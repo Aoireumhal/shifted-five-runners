@@ -10,10 +10,11 @@ def main():
     parser.add_argument('--resume', action='store_true')
     parser.add_argument('--numeric-only', action='store_true')
     args = parser.parse_args()
-    command, env = prepare(
-        ['+Shifted.FiniteConnection', '+Shifted.CertifiedHeight'],
-        ['ScanMachine', 'FrameMachine'],
-    )
+    targets = ['+Shifted.FiniteConnection', '+Shifted.CertifiedHeight']
+    if not args.numeric_only:
+        # Complete is elaborated directly and also imports Dilation.
+        targets.append('+Shifted.Dilation')
+    command, env = prepare(targets, ['ScanMachine', 'FrameMachine'])
 
     def check(name):
         print('Elaborating', name, flush=True)
