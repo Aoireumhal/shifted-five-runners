@@ -12,6 +12,8 @@ Blanco, Criado and Santos previously proved the exact value and exhibited a wors
 
 ## Verification
 
+**Global classification CI status (2 December 2026).** When this note was posted, the global classification had yet to complete a fresh end-to-end CI rebuild. The first full job for commit `9d8a17e` is linked below. Its scope includes rebuilding the project’s atlas from source, auditing all six declarations, and replaying the full import closure. The standard-tuple job passed separately. [Full job and live log](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868497) · [Standard-tuple result](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868998)
+
 To check the exceptional ray with Python 3, run the following command. It regenerates all 217 nodes of the exact rational phase certificate and compares them byte for byte with the published data.
 
 ```sh
@@ -33,8 +35,6 @@ The integer classification, real classification and strongest universal sharp th
 The build pins Lean 4.36.0 and Mathlib v4.36.0. Three adapted geometry-of-numbers modules by Ralf Stephan are provided under Apache 2.0. [Upstream and changes](Shifted/Vendor/Minkowski/SOURCE.md) · [License](Shifted/Vendor/Minkowski/LICENSE)
 
 ## Publication and verification history
-
-The default CI job rebuilds the standard five-speed theorem, audits three declarations, and regenerates the 217-node certificate. Select the full replay in the Actions tab to rebuild the global classification and its 1,523 native decisions. [GitHub Actions runs](https://github.com/Aoireumhal/shifted-five-runners/actions/workflows/lean.yml)
 
 The manuscript is public on GitHub. This repository lists no arXiv identifier or independent peer-review report for this manuscript. The commits below document public revisions. The first public snapshot sets the limit of what Git history can establish about earlier work.
 

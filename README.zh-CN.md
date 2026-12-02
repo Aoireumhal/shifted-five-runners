@@ -12,6 +12,8 @@ Blanco、Criado 和 Santos 已在命题 5.11 算出标准速度组的准确值�
 
 ## 复验
 
+**全域分类的 CI 状态（2026 年 12 月 2 日）。** 截至本条记录发布时，全域分类尚未经 CI 从干净检出完整重建。提交 `9d8a17e` 的首次全量任务需要从源码重建图集、审计六项声明，并完成全部导入模块的内核重放。同次运行的标准速度组已单独通过。[全量任务及日志](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868497) · [标准组结果](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868998)
+
 要复核例外速度组的锐界，只需 Python 3。以下命令以有理数重新生成全部 217 个证书节点，并与发布数据逐字节比对。
 
 ```sh
@@ -33,8 +35,6 @@ python3 -B scripts/rebuild_sharp_certificate.py
 项目固定使用 Lean 4.36.0 和 Mathlib v4.36.0。Ralf Stephan 编写的三个数的几何模块在适配后以 Apache 2.0 许可随项目提供。[上游来源与修改说明](Shifted/Vendor/Minkowski/SOURCE.md) · [许可证](Shifted/Vendor/Minkowski/LICENSE)
 
 ## 发布与验证记录
-
-默认 CI 重建标准五速度组的定理，审计三项声明，并重新生成 217 节点证书。若要重建全域分类及其 1,523 项原生计算，可在 Actions 中手动选择完整复验。 [查看自动验证记录](https://github.com/Aoireumhal/shifted-five-runners/actions/workflows/lean.yml)
 
 本项目以 GitHub 研究稿发布。仓库未列出本稿的 arXiv 编号或独立同行评审报告。以下提交可用于追溯公开版本。首次公开前的逐步推导仅在有同期记录时才能还原。
 

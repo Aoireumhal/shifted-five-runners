@@ -2,6 +2,10 @@
 
 ## Continuous verification · 持续验证
 
+**Global classification CI status (2 December 2026).** When this note was posted, the global classification had yet to complete a fresh end-to-end CI rebuild. The first full job for commit `9d8a17e` is linked below. Its scope includes rebuilding the project’s atlas from source, auditing all six declarations, and replaying the full import closure. The standard-tuple job passed separately. [Full job and live log](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868497) · [Standard-tuple result](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868998)
+
+**全域分类的 CI 状态（2026 年 12 月 2 日）。** 截至本条记录发布时，全域分类尚未经 CI 从干净检出完整重建。提交 `9d8a17e` 的首次全量任务需要从源码重建图集、审计六项声明，并完成全部导入模块的内核重放。同次运行的标准速度组已单独通过。[全量任务及日志](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868497) · [标准组结果](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868998)
+
 [Lean verification](.github/workflows/lean.yml) rebuilds the standard-tuple proof on every push and pull request using Lean 4.36.0. It checks the all-phase lower bound at `15/94`, the matching upper-bound witness, and failure at `1/6`. Each declaration uses `propext`, `Classical.choice` and `Quot.sound`, with zero native decisions. The job also reproduces the published 217-node rational certificate byte for byte.
 
 每次推送和拉取请求会使用 Lean 4.36.0 重编译标准速度组的证明，审计任意初相位的 `15/94` 下界、达到相同上界的反例相位，以及 `1/6` 间距的失败。三项声明各只使用上述三个 Lean 标准公理，原生判定数为零。工作流还会逐字节再生发布的 217 节点有理数证书。
