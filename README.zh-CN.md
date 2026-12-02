@@ -12,7 +12,7 @@ Blanco、Criado 和 Santos 已在命题 5.11 算出标准速度组的准确值�
 
 ## 复验
 
-**全域分类的 CI 状态（2026 年 12 月 2 日）。** 截至本条记录发布时，全域分类尚未经 CI 从干净检出完整重建。提交 `9d8a17e` 的首次全量任务需要从源码重建图集、审计六项声明，并完成全部导入模块的内核重放。同次运行的标准速度组已单独通过。[全量任务及日志](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868497) · [标准组结果](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868998)
+**全域分类已于 2026 年 12 月 2 日通过全量 CI 冷启动重建。** GitHub Actions 从干净检出的提交 [`544a6a5`](https://github.com/Aoireumhal/shifted-five-runners/commit/544a6a5cac1652150634df6dbc270e0cf022f799) 开始，耗时 1 小时 56 分 32 秒。它编译了全部 1,133 个五速度图集模块和 90 个低维图集模块，核验了十个素数的覆盖表，审计了六项声明，并从 `Shifted.KernelSharp` 完成了全导入闭包的 `leanchecker --fresh` 内核重放。[全量重建日志](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947093) · [标准速度组核验](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947327)
 
 要复核例外速度组的锐界，只需 Python 3。以下命令以有理数重新生成全部 217 个证书节点，并与发布数据逐字节比对。
 
