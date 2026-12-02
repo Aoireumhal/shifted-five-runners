@@ -30,9 +30,17 @@ python3 scripts/verify_prime_tables.py
 python3 scripts/verify_census_lean.py
 lake build +Shifted.IrrationalSpeeds +Shifted.PhaseCover.Sharp
 
-# Keep the checked finite census in place when elaborating these two modules.
+# Keep the checked finite census in place when elaborating the final modules.
 build_lib=.lake/build/lib/lean/Shifted
 lake env lean -DwarningAsError=true -o "$build_lib/RealComplete.olean" Shifted/RealComplete.lean
 lake env lean -DwarningAsError=true -o "$build_lib/SharpFive.olean" Shifted/SharpFive.lean
-lake env lean -DwarningAsError=true Audit.lean
-LEAN_NUM_THREADS=1 lake env leanchecker --fresh --verbose Shifted.SharpFive
+lake env lean -DwarningAsError=true -o "$build_lib/KernelSharp.olean" Shifted/KernelSharp.lean
+
+audit_log=$(mktemp)
+trap 'rm -f "$audit_log"' 0
+if ! lake env lean -DwarningAsError=true Audit.lean > "$audit_log" 2>&1; then
+    cat "$audit_log" >&2
+    exit 1
+fi
+python3 scripts/check_axioms.py "$audit_log"
+LEAN_NUM_THREADS=1 lake env leanchecker --fresh --verbose Shifted.KernelSharp
