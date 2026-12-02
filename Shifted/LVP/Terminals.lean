@@ -1,0 +1,168 @@
+module
+public import Shifted.LVP.Terminals.B00
+public import Shifted.LVP.Terminals.B01
+public import Shifted.LVP.Terminals.B02
+public import Shifted.LVP.Terminals.B03
+public import Shifted.LVP.Terminals.B04
+public import Shifted.LVP.Terminals.B05
+public import Shifted.LVP.Terminals.B06
+public import Shifted.LVP.Terminals.B07
+public import Shifted.LVP.Terminals.B08
+public import Shifted.LVP.Terminals.B09
+public import Shifted.LVP.Terminals.B10
+public import Shifted.LVP.Terminals.B11
+public import Shifted.LVP.Terminals.B12
+public import Shifted.LVP.Terminals.B13
+public import Shifted.LVP.Terminals.B14
+public import Shifted.LVP.Terminals.B15
+public import Shifted.LVP.Terminals.B16
+public import Shifted.LVP.Terminals.B17
+public import Shifted.LVP.Terminals.B18
+public import Shifted.LVP.Terminals.B19
+public import Shifted.LVP.Terminals.B20
+public import Shifted.LVP.Terminals.B21
+public import Shifted.LVP.Terminals.B22
+public import Shifted.LVP.Terminals.B23
+public import Shifted.LVP.Terminals.B24
+public import Shifted.LVP.Terminals.B25
+public import Shifted.LVP.Terminals.B26
+public import Shifted.LVP.Terminals.B27
+public import Shifted.LVP.Terminals.B28
+public import Shifted.LVP.Terminals.B29
+public import Shifted.LVP.Terminals.B30
+public import Shifted.LVP.Terminals.B31
+public import Shifted.LVP.Terminals.B32
+public import Shifted.LVP.Terminals.B33
+public import Shifted.LVP.Terminals.B34
+public import Shifted.LVP.Terminals.B35
+public import Shifted.LVP.Terminals.B36
+public import Shifted.LVP.Terminals.B37
+public import Shifted.LVP.Terminals.B38
+public import Shifted.LVP.Terminals.B39
+public import Shifted.LVP.Terminals.B40
+public import Shifted.LVP.Terminals.B41
+public import Shifted.LVP.Terminals.B42
+public import Shifted.LVP.Terminals.B43
+public import Shifted.LVP.Terminals.B44
+public import Shifted.LVP.Terminals.B45
+public import Shifted.LVP.Terminals.B46
+public import Shifted.LVP.Terminals.B47
+public import Shifted.LVP.Terminals.B48
+public import Shifted.LVP.Terminals.B49
+public import Shifted.LVP.Terminals.B50
+public import Shifted.LVP.Terminals.B51
+public import Shifted.LVP.Terminals.B52
+public import Shifted.LVP.Terminals.B53
+public import Shifted.LVP.Terminals.B54
+public import Shifted.LVP.Terminals.B55
+public import Shifted.LVP.Terminals.B56
+public import Shifted.LVP.Terminals.B57
+public import Shifted.LVP.Terminals.B58
+public import Shifted.LVP.Terminals.B59
+public import Shifted.LVP.Terminals.B60
+public import Shifted.LVP.Terminals.B61
+public import Shifted.LVP.Terminals.B62
+public import Shifted.LVP.Terminals.B63
+public import Shifted.LVP.Terminals.B64
+public import Shifted.LVP.Terminals.B65
+public import Shifted.LVP.Terminals.B66
+public import Shifted.LVP.Terminals.B67
+public import Shifted.LVP.Terminals.B68
+public import Shifted.LVP.Terminals.B69
+public import Shifted.LVP.Terminals.B70
+public import Shifted.LVP.Terminals.B71
+public import Shifted.LVP.Terminals.B72
+public import Shifted.LVP.Terminals.B73
+public import Shifted.LVP.Terminals.B74
+public import Shifted.LVP.Terminals.B75
+public import Shifted.LVP.Terminals.B76
+public import Shifted.LVP.Terminals.B77
+public import Shifted.LVP.Terminals.B78
+
+@[expose] public section
+namespace Shifted.LVP.Terminals
+def blocks : List (List (System × Certificate)) := [B00,B01,B02,B03,B04,B05,B06,B07,B08,B09,B10,B11,B12,B13,B14,B15,B16,B17,B18,B19,B20,B21,B22,B23,B24,B25,B26,B27,B28,B29,B30,B31,B32,B33,B34,B35,B36,B37,B38,B39,B40,B41,B42,B43,B44,B45,B46,B47,B48,B49,B50,B51,B52,B53,B54,B55,B56,B57,B58,B59,B60,B61,B62,B63,B64,B65,B66,B67,B68,B69,B70,B71,B72,B73,B74,B75,B76,B77,B78]
+theorem all_excluded (t : List (System × Certificate)) (h : t∈blocks) : ∀ e∈t,∀ x,¬ Satisfies e.1 x := by
+  apply batch_sound
+  simp only [blocks,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact B00_checked
+  · exact B01_checked
+  · exact B02_checked
+  · exact B03_checked
+  · exact B04_checked
+  · exact B05_checked
+  · exact B06_checked
+  · exact B07_checked
+  · exact B08_checked
+  · exact B09_checked
+  · exact B10_checked
+  · exact B11_checked
+  · exact B12_checked
+  · exact B13_checked
+  · exact B14_checked
+  · exact B15_checked
+  · exact B16_checked
+  · exact B17_checked
+  · exact B18_checked
+  · exact B19_checked
+  · exact B20_checked
+  · exact B21_checked
+  · exact B22_checked
+  · exact B23_checked
+  · exact B24_checked
+  · exact B25_checked
+  · exact B26_checked
+  · exact B27_checked
+  · exact B28_checked
+  · exact B29_checked
+  · exact B30_checked
+  · exact B31_checked
+  · exact B32_checked
+  · exact B33_checked
+  · exact B34_checked
+  · exact B35_checked
+  · exact B36_checked
+  · exact B37_checked
+  · exact B38_checked
+  · exact B39_checked
+  · exact B40_checked
+  · exact B41_checked
+  · exact B42_checked
+  · exact B43_checked
+  · exact B44_checked
+  · exact B45_checked
+  · exact B46_checked
+  · exact B47_checked
+  · exact B48_checked
+  · exact B49_checked
+  · exact B50_checked
+  · exact B51_checked
+  · exact B52_checked
+  · exact B53_checked
+  · exact B54_checked
+  · exact B55_checked
+  · exact B56_checked
+  · exact B57_checked
+  · exact B58_checked
+  · exact B59_checked
+  · exact B60_checked
+  · exact B61_checked
+  · exact B62_checked
+  · exact B63_checked
+  · exact B64_checked
+  · exact B65_checked
+  · exact B66_checked
+  · exact B67_checked
+  · exact B68_checked
+  · exact B69_checked
+  · exact B70_checked
+  · exact B71_checked
+  · exact B72_checked
+  · exact B73_checked
+  · exact B74_checked
+  · exact B75_checked
+  · exact B76_checked
+  · exact B77_checked
+  · exact B78_checked
+end Shifted.LVP.Terminals

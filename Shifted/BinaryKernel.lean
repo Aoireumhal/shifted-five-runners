@@ -1,0 +1,274 @@
+module
+public import Shifted.BinaryKernel.B000
+public import Shifted.BinaryKernel.B001
+public import Shifted.BinaryKernel.B002
+public import Shifted.BinaryKernel.B003
+public import Shifted.BinaryKernel.B004
+public import Shifted.BinaryKernel.B005
+public import Shifted.BinaryKernel.B006
+public import Shifted.BinaryKernel.B007
+public import Shifted.BinaryKernel.B008
+public import Shifted.BinaryKernel.B009
+public import Shifted.BinaryKernel.B010
+public import Shifted.BinaryKernel.B011
+public import Shifted.BinaryKernel.B012
+public import Shifted.BinaryKernel.B013
+public import Shifted.BinaryKernel.B014
+public import Shifted.BinaryKernel.B015
+public import Shifted.BinaryKernel.B016
+public import Shifted.BinaryKernel.B017
+public import Shifted.BinaryKernel.B018
+public import Shifted.BinaryKernel.B019
+public import Shifted.BinaryKernel.B020
+public import Shifted.BinaryKernel.B021
+public import Shifted.BinaryKernel.B022
+public import Shifted.BinaryKernel.B023
+public import Shifted.BinaryKernel.B024
+public import Shifted.BinaryKernel.B025
+public import Shifted.BinaryKernel.B026
+public import Shifted.BinaryKernel.B027
+public import Shifted.BinaryKernel.B028
+public import Shifted.BinaryKernel.B029
+public import Shifted.BinaryKernel.B030
+public import Shifted.BinaryKernel.B031
+public import Shifted.BinaryKernel.B032
+public import Shifted.BinaryKernel.B033
+public import Shifted.BinaryKernel.B034
+public import Shifted.BinaryKernel.B035
+public import Shifted.BinaryKernel.B036
+public import Shifted.BinaryKernel.B037
+public import Shifted.BinaryKernel.B038
+public import Shifted.BinaryKernel.B039
+public import Shifted.BinaryKernel.B040
+public import Shifted.BinaryKernel.B041
+public import Shifted.BinaryKernel.B042
+public import Shifted.BinaryKernel.B043
+public import Shifted.BinaryKernel.B044
+public import Shifted.BinaryKernel.B045
+public import Shifted.BinaryKernel.B046
+public import Shifted.BinaryKernel.B047
+public import Shifted.BinaryKernel.B048
+public import Shifted.BinaryKernel.B049
+public import Shifted.BinaryKernel.B050
+public import Shifted.BinaryKernel.B051
+public import Shifted.BinaryKernel.B052
+public import Shifted.BinaryKernel.B053
+public import Shifted.BinaryKernel.B054
+public import Shifted.BinaryKernel.B055
+public import Shifted.BinaryKernel.B056
+public import Shifted.BinaryKernel.B057
+public import Shifted.BinaryKernel.B058
+public import Shifted.BinaryKernel.B059
+public import Shifted.BinaryKernel.B060
+public import Shifted.BinaryKernel.B061
+public import Shifted.BinaryKernel.B062
+public import Shifted.BinaryKernel.B063
+public import Shifted.BinaryKernel.B064
+public import Shifted.BinaryKernel.B065
+public import Shifted.BinaryKernel.B066
+public import Shifted.BinaryKernel.B067
+public import Shifted.BinaryKernel.B068
+public import Shifted.BinaryKernel.B069
+public import Shifted.BinaryKernel.B070
+public import Shifted.BinaryKernel.B071
+public import Shifted.BinaryKernel.B072
+public import Shifted.BinaryKernel.B073
+public import Shifted.BinaryKernel.B074
+public import Shifted.BinaryKernel.B075
+public import Shifted.BinaryKernel.B076
+public import Shifted.BinaryKernel.B077
+public import Shifted.BinaryKernel.B078
+public import Shifted.BinaryKernel.B079
+public import Shifted.BinaryKernel.B080
+public import Shifted.BinaryKernel.B081
+public import Shifted.BinaryKernel.B082
+public import Shifted.BinaryKernel.B083
+public import Shifted.BinaryKernel.B084
+public import Shifted.BinaryKernel.B085
+public import Shifted.BinaryKernel.B086
+public import Shifted.BinaryKernel.B087
+public import Shifted.BinaryKernel.B088
+public import Shifted.BinaryKernel.B089
+public import Shifted.BinaryKernel.B090
+public import Shifted.BinaryKernel.B091
+public import Shifted.BinaryKernel.B092
+public import Shifted.BinaryKernel.B093
+public import Shifted.BinaryKernel.B094
+public import Shifted.BinaryKernel.B095
+public import Shifted.BinaryKernel.B096
+public import Shifted.BinaryKernel.B097
+public import Shifted.BinaryKernel.B098
+public import Shifted.BinaryKernel.B099
+public import Shifted.BinaryKernel.B100
+public import Shifted.BinaryKernel.B101
+public import Shifted.BinaryKernel.B102
+public import Shifted.BinaryKernel.B103
+public import Shifted.BinaryKernel.B104
+public import Shifted.BinaryKernel.B105
+public import Shifted.BinaryKernel.B106
+public import Shifted.BinaryKernel.B107
+public import Shifted.BinaryKernel.B108
+public import Shifted.BinaryKernel.B109
+public import Shifted.BinaryKernel.B110
+public import Shifted.BinaryKernel.B111
+public import Shifted.BinaryKernel.B112
+public import Shifted.BinaryKernel.B113
+public import Shifted.BinaryKernel.B114
+public import Shifted.BinaryKernel.B115
+public import Shifted.BinaryKernel.B116
+public import Shifted.BinaryKernel.B117
+public import Shifted.BinaryKernel.B118
+public import Shifted.BinaryKernel.B119
+public import Shifted.BinaryKernel.B120
+public import Shifted.BinaryKernel.B121
+public import Shifted.BinaryKernel.B122
+public import Shifted.BinaryKernel.B123
+public import Shifted.BinaryKernel.B124
+public import Shifted.BinaryKernel.B125
+public import Shifted.BinaryKernel.B126
+public import Shifted.BinaryKernel.B127
+@[expose] public section
+namespace Shifted.Chart.Binary
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+theorem exists_plan_kernel (C : Cols) : ∃ n, valid C n=true := by
+  have blocks (q : Fin 128) : (List.range 256).all (fun j => valid (decode (q.val*256+j)) (proposed (q.val*256+j)))=true := by
+    fin_cases q
+    · exact B000.checked
+    · exact B001.checked
+    · exact B002.checked
+    · exact B003.checked
+    · exact B004.checked
+    · exact B005.checked
+    · exact B006.checked
+    · exact B007.checked
+    · exact B008.checked
+    · exact B009.checked
+    · exact B010.checked
+    · exact B011.checked
+    · exact B012.checked
+    · exact B013.checked
+    · exact B014.checked
+    · exact B015.checked
+    · exact B016.checked
+    · exact B017.checked
+    · exact B018.checked
+    · exact B019.checked
+    · exact B020.checked
+    · exact B021.checked
+    · exact B022.checked
+    · exact B023.checked
+    · exact B024.checked
+    · exact B025.checked
+    · exact B026.checked
+    · exact B027.checked
+    · exact B028.checked
+    · exact B029.checked
+    · exact B030.checked
+    · exact B031.checked
+    · exact B032.checked
+    · exact B033.checked
+    · exact B034.checked
+    · exact B035.checked
+    · exact B036.checked
+    · exact B037.checked
+    · exact B038.checked
+    · exact B039.checked
+    · exact B040.checked
+    · exact B041.checked
+    · exact B042.checked
+    · exact B043.checked
+    · exact B044.checked
+    · exact B045.checked
+    · exact B046.checked
+    · exact B047.checked
+    · exact B048.checked
+    · exact B049.checked
+    · exact B050.checked
+    · exact B051.checked
+    · exact B052.checked
+    · exact B053.checked
+    · exact B054.checked
+    · exact B055.checked
+    · exact B056.checked
+    · exact B057.checked
+    · exact B058.checked
+    · exact B059.checked
+    · exact B060.checked
+    · exact B061.checked
+    · exact B062.checked
+    · exact B063.checked
+    · exact B064.checked
+    · exact B065.checked
+    · exact B066.checked
+    · exact B067.checked
+    · exact B068.checked
+    · exact B069.checked
+    · exact B070.checked
+    · exact B071.checked
+    · exact B072.checked
+    · exact B073.checked
+    · exact B074.checked
+    · exact B075.checked
+    · exact B076.checked
+    · exact B077.checked
+    · exact B078.checked
+    · exact B079.checked
+    · exact B080.checked
+    · exact B081.checked
+    · exact B082.checked
+    · exact B083.checked
+    · exact B084.checked
+    · exact B085.checked
+    · exact B086.checked
+    · exact B087.checked
+    · exact B088.checked
+    · exact B089.checked
+    · exact B090.checked
+    · exact B091.checked
+    · exact B092.checked
+    · exact B093.checked
+    · exact B094.checked
+    · exact B095.checked
+    · exact B096.checked
+    · exact B097.checked
+    · exact B098.checked
+    · exact B099.checked
+    · exact B100.checked
+    · exact B101.checked
+    · exact B102.checked
+    · exact B103.checked
+    · exact B104.checked
+    · exact B105.checked
+    · exact B106.checked
+    · exact B107.checked
+    · exact B108.checked
+    · exact B109.checked
+    · exact B110.checked
+    · exact B111.checked
+    · exact B112.checked
+    · exact B113.checked
+    · exact B114.checked
+    · exact B115.checked
+    · exact B116.checked
+    · exact B117.checked
+    · exact B118.checked
+    · exact B119.checked
+    · exact B120.checked
+    · exact B121.checked
+    · exact B122.checked
+    · exact B123.checked
+    · exact B124.checked
+    · exact B125.checked
+    · exact B126.checked
+    · exact B127.checked
+  let z := code C
+  have lt := code_lt C
+  let q : Fin 128 := ⟨z/256,by dsimp [z];omega⟩
+  have h := List.all_eq_true.mp (blocks q) (z%256) (List.mem_range.mpr (Nat.mod_lt _ (by decide)))
+  have eq : q.val*256+z%256=z := by dsimp [q];omega
+  rw [eq] at h
+  refine ⟨proposed z,?_⟩
+  simpa [z,decode_code] using h
+end Shifted.Chart.Binary

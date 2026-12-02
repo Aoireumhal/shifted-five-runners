@@ -1,0 +1,334 @@
+module
+public import Shifted.PhaseCover.Five.V1_10_11_12_20
+public import Shifted.PhaseCover.Five.V1_11_12_13_26
+public import Shifted.PhaseCover.Five.V1_12_13_14_24
+public import Shifted.PhaseCover.Five.V1_12_13_14_27
+public import Shifted.PhaseCover.Five.V1_12_13_14_28
+public import Shifted.PhaseCover.Five.V1_12_13_24_26
+public import Shifted.PhaseCover.Five.V1_12_13_25_50
+public import Shifted.PhaseCover.Five.V1_14_15_16_28
+public import Shifted.PhaseCover.Five.V1_16_17_18_32
+public import Shifted.PhaseCover.Five.V1_17_18_19_38
+public import Shifted.PhaseCover.Five.V1_18_19_20_36
+public import Shifted.PhaseCover.Five.V1_2_11_12_23
+public import Shifted.PhaseCover.Five.V1_2_12_13_25
+public import Shifted.PhaseCover.Five.V1_2_14_15_29
+public import Shifted.PhaseCover.Five.V1_2_16_17_33
+public import Shifted.PhaseCover.Five.V1_2_18_19_37
+public import Shifted.PhaseCover.Five.V1_2_3_4_14
+public import Shifted.PhaseCover.Five.V1_2_3_4_15
+public import Shifted.PhaseCover.Five.V1_2_3_4_6
+public import Shifted.PhaseCover.Five.V1_2_3_4_7
+public import Shifted.PhaseCover.Five.V1_2_3_4_8
+public import Shifted.PhaseCover.Five.V1_2_3_5_10
+public import Shifted.PhaseCover.Five.V1_2_3_5_6
+public import Shifted.PhaseCover.Five.V1_2_3_5_8
+public import Shifted.PhaseCover.Five.V1_2_4_5_10
+public import Shifted.PhaseCover.Five.V1_2_5_6_10
+public import Shifted.PhaseCover.Five.V1_2_5_6_11
+public import Shifted.PhaseCover.Five.V1_2_6_7_12
+public import Shifted.PhaseCover.Five.V1_2_6_7_13
+public import Shifted.PhaseCover.Five.V1_2_7_8_16
+public import Shifted.PhaseCover.Five.V1_2_8_9_17
+public import Shifted.PhaseCover.Five.V1_2_9_10_19
+public import Shifted.PhaseCover.Five.V1_3_19_20_21
+public import Shifted.PhaseCover.Five.V1_3_4_5_10
+public import Shifted.PhaseCover.Five.V1_3_4_5_11
+public import Shifted.PhaseCover.Five.V1_3_4_5_18
+public import Shifted.PhaseCover.Five.V1_3_4_5_19
+public import Shifted.PhaseCover.Five.V1_3_4_5_6
+public import Shifted.PhaseCover.Five.V1_3_4_5_7
+public import Shifted.PhaseCover.Five.V1_3_4_5_8
+public import Shifted.PhaseCover.Five.V1_3_4_5_9
+public import Shifted.PhaseCover.Five.V1_3_4_6_8
+public import Shifted.PhaseCover.Five.V1_3_4_7_10
+public import Shifted.PhaseCover.Five.V1_3_4_7_14
+public import Shifted.PhaseCover.Five.V1_3_4_7_8
+public import Shifted.PhaseCover.Five.V1_3_4_8_10
+public import Shifted.PhaseCover.Five.V1_3_4_8_11
+public import Shifted.PhaseCover.Five.V1_3_4_8_15
+public import Shifted.PhaseCover.Five.V1_3_4_8_16
+public import Shifted.PhaseCover.Five.V1_3_4_8_9
+public import Shifted.PhaseCover.Five.V1_4_5_6_7
+public import Shifted.PhaseCover.Five.V1_4_5_6_8
+public import Shifted.PhaseCover.Five.V1_4_5_7_8
+public import Shifted.PhaseCover.Five.V1_4_5_8_10
+public import Shifted.PhaseCover.Five.V1_4_5_9_15
+public import Shifted.PhaseCover.Five.V1_4_5_9_18
+public import Shifted.PhaseCover.Five.V1_4_7_8_10
+public import Shifted.PhaseCover.Five.V1_5_6_7_10
+public import Shifted.PhaseCover.Five.V1_5_6_7_11
+public import Shifted.PhaseCover.Five.V1_5_6_7_14
+public import Shifted.PhaseCover.Five.V1_6_7_12_14
+public import Shifted.PhaseCover.Five.V1_6_7_13_26
+public import Shifted.PhaseCover.Five.V1_6_7_8_12
+public import Shifted.PhaseCover.Five.V1_6_7_8_15
+public import Shifted.PhaseCover.Five.V1_6_7_8_16
+public import Shifted.PhaseCover.Five.V1_7_8_15_22
+public import Shifted.PhaseCover.Five.V1_7_8_9_14
+public import Shifted.PhaseCover.Five.V1_7_8_9_18
+public import Shifted.PhaseCover.Five.V1_8_9_10_16
+public import Shifted.PhaseCover.Five.V1_8_9_10_20
+public import Shifted.PhaseCover.Five.V1_9_10_11_18
+public import Shifted.PhaseCover.Five.V1_9_10_11_21
+public import Shifted.PhaseCover.Five.V1_9_10_11_22
+public import Shifted.PhaseCover.Five.V2_3_4_5_6
+public import Shifted.PhaseCover.Five.V2_3_4_5_8
+public import Shifted.PhaseCover.Five.V2_3_5_6_10
+public import Shifted.PhaseCover.Five.V2_3_5_6_7
+public import Shifted.PhaseCover.Five.V2_3_5_7_12
+public import Shifted.PhaseCover.Five.V2_3_5_7_15
+public import Shifted.PhaseCover.Five.V2_3_5_8_16
+public import Shifted.PhaseCover.Five.V2_3_6_8_13
+public import Shifted.PhaseCover.Five.V2_4_11_13_24
+public import Shifted.PhaseCover.Five.V2_4_25_27_50
+public import Shifted.PhaseCover.Five.V2_4_5_7_14
+public import Shifted.PhaseCover.Five.V2_4_9_11_20
+public import Shifted.PhaseCover.Five.V2_5_7_9_18
+public import Shifted.PhaseCover.Five.V2_6_27_29_31
+public import Shifted.PhaseCover.Five.V2_7_9_11_14
+public import Shifted.PhaseCover.Five.V2_7_9_11_22
+public import Shifted.PhaseCover.Five.V2_7_9_16_25
+public import Shifted.PhaseCover.Five.V2_9_11_13_18
+public import Shifted.PhaseCover.Five.V2_9_11_13_26
+public import Shifted.PhaseCover.Five.V2_9_11_20_40
+public import Shifted.PhaseCover.Five.V3_10_13_16_20
+public import Shifted.PhaseCover.Five.V3_11_14_17_22
+public import Shifted.PhaseCover.Five.V3_11_14_17_25
+public import Shifted.PhaseCover.Five.V3_11_14_17_34
+public import Shifted.PhaseCover.Five.V3_13_16_19_26
+public import Shifted.PhaseCover.Five.V3_14_17_20_40
+public import Shifted.PhaseCover.Five.V3_16_19_22_32
+public import Shifted.PhaseCover.Five.V3_17_20_23_26
+public import Shifted.PhaseCover.Five.V3_17_20_23_34
+public import Shifted.PhaseCover.Five.V3_4_7_11_22
+public import Shifted.PhaseCover.Five.V3_4_7_8_10
+public import Shifted.PhaseCover.Five.V3_5_6_8_13
+public import Shifted.PhaseCover.Five.V3_5_8_10_11
+public import Shifted.PhaseCover.Five.V3_5_8_13_26
+public import Shifted.PhaseCover.Five.V3_6_10_13_23
+public import Shifted.PhaseCover.Five.V3_6_14_17_31
+public import Shifted.PhaseCover.Five.V3_6_16_19_35
+public import Shifted.PhaseCover.Five.V3_6_20_23_43
+public import Shifted.PhaseCover.Five.V3_6_23_26_49
+public import Shifted.PhaseCover.Five.V3_6_8_11_19
+public import Shifted.PhaseCover.Five.V3_7_10_17_34
+public import Shifted.PhaseCover.Five.V3_8_11_14_16
+public import Shifted.PhaseCover.Five.V3_8_11_19_38
+public import Shifted.PhaseCover.Five.V3_9_20_23_26
+public import Shifted.PhaseCover.Five.V4_13_17_21_25
+public import Shifted.PhaseCover.Five.V4_30_35_39_74
+public import Shifted.PhaseCover.Five.V4_41_45_52_86
+public import Shifted.PhaseCover.Five.V4_5_9_10_13
+public import Shifted.PhaseCover.Five.V4_5_9_13_26
+public import Shifted.PhaseCover.Five.V4_7_11_15_30
+public import Shifted.PhaseCover.Five.V4_7_8_11_18
+public import Shifted.PhaseCover.Five.V5_10_11_16_27
+public import Shifted.PhaseCover.Five.V5_10_12_17_29
+public import Shifted.PhaseCover.Five.V5_10_13_18_31
+public import Shifted.PhaseCover.Five.V5_11_16_21_22
+public import Shifted.PhaseCover.Five.V5_12_17_22_24
+public import Shifted.PhaseCover.Five.V5_13_18_23_26
+public import Shifted.PhaseCover.Five.V5_6_11_12_16
+public import Shifted.PhaseCover.Five.V5_6_11_16_32
+public import Shifted.PhaseCover.Five.V5_6_11_17_18
+public import Shifted.PhaseCover.Five.V5_7_10_12_19
+public import Shifted.PhaseCover.Five.V5_7_12_14_17
+public import Shifted.PhaseCover.Five.V5_7_12_19_38
+public import Shifted.PhaseCover.Five.V5_8_10_13_21
+public import Shifted.PhaseCover.Five.V5_8_13_16_18
+public import Shifted.PhaseCover.Five.V5_8_13_18_36
+public import Shifted.PhaseCover.Five.V5_9_14_18_19
+public import Shifted.PhaseCover.Five.V6_11_12_17_28
+public import Shifted.PhaseCover.Five.V6_11_17_22_23
+public import Shifted.PhaseCover.Five.V6_11_17_22_34
+public import Shifted.PhaseCover.Five.V6_12_13_19_32
+public import Shifted.PhaseCover.Five.V6_12_17_23_40
+public import Shifted.PhaseCover.Five.V6_13_19_25_26
+public import Shifted.PhaseCover.Five.V6_18_24_25_30
+public import Shifted.PhaseCover.Five.V6_7_12_13_20
+public import Shifted.PhaseCover.Five.V6_7_13_19_38
+public import Shifted.PhaseCover.Five.V7_10_14_17_27
+public import Shifted.PhaseCover.Five.V7_10_17_20_24
+public import Shifted.PhaseCover.Five.V7_14_17_24_34
+public import Shifted.PhaseCover.Five.V7_14_17_24_41
+public import Shifted.PhaseCover.Five.V7_8_14_15_23
+public import Shifted.PhaseCover.Five.V7_8_15_16_22
+public import Shifted.PhaseCover.Five.V7_9_16_18_23
+public import Shifted.PhaseCover.Five.V8_11_16_19_30
+public import Shifted.PhaseCover.Five.V8_11_19_22_27
+public import Shifted.PhaseCover.Five.V8_9_17_18_25
+public import Shifted.PhaseCover.Five.V9_11_18_20_31
+public import Shifted.PhaseCover.Five.V9_11_20_22_29
+public import Shifted.PhaseCover.Five.V9_14_18_23_37
+public import Shifted.PhaseCover.Five.V9_42_50_59_68
+@[expose] public section
+namespace Shifted.PhaseCover.Five
+def examples : List (Fin 5 → ℕ) := [Shifted.PhaseCover.Five.V1_10_11_12_20.speeds,Shifted.PhaseCover.Five.V1_11_12_13_26.speeds,Shifted.PhaseCover.Five.V1_12_13_14_24.speeds,Shifted.PhaseCover.Five.V1_12_13_14_27.speeds,Shifted.PhaseCover.Five.V1_12_13_14_28.speeds,Shifted.PhaseCover.Five.V1_12_13_24_26.speeds,Shifted.PhaseCover.Five.V1_12_13_25_50.speeds,Shifted.PhaseCover.Five.V1_14_15_16_28.speeds,Shifted.PhaseCover.Five.V1_16_17_18_32.speeds,Shifted.PhaseCover.Five.V1_17_18_19_38.speeds,Shifted.PhaseCover.Five.V1_18_19_20_36.speeds,Shifted.PhaseCover.Five.V1_2_11_12_23.speeds,Shifted.PhaseCover.Five.V1_2_12_13_25.speeds,Shifted.PhaseCover.Five.V1_2_14_15_29.speeds,Shifted.PhaseCover.Five.V1_2_16_17_33.speeds,Shifted.PhaseCover.Five.V1_2_18_19_37.speeds,Shifted.PhaseCover.Five.V1_2_3_4_14.speeds,Shifted.PhaseCover.Five.V1_2_3_4_15.speeds,Shifted.PhaseCover.Five.V1_2_3_4_6.speeds,Shifted.PhaseCover.Five.V1_2_3_4_7.speeds,Shifted.PhaseCover.Five.V1_2_3_4_8.speeds,Shifted.PhaseCover.Five.V1_2_3_5_10.speeds,Shifted.PhaseCover.Five.V1_2_3_5_6.speeds,Shifted.PhaseCover.Five.V1_2_3_5_8.speeds,Shifted.PhaseCover.Five.V1_2_4_5_10.speeds,Shifted.PhaseCover.Five.V1_2_5_6_10.speeds,Shifted.PhaseCover.Five.V1_2_5_6_11.speeds,Shifted.PhaseCover.Five.V1_2_6_7_12.speeds,Shifted.PhaseCover.Five.V1_2_6_7_13.speeds,Shifted.PhaseCover.Five.V1_2_7_8_16.speeds,Shifted.PhaseCover.Five.V1_2_8_9_17.speeds,Shifted.PhaseCover.Five.V1_2_9_10_19.speeds,Shifted.PhaseCover.Five.V1_3_19_20_21.speeds,Shifted.PhaseCover.Five.V1_3_4_5_10.speeds,Shifted.PhaseCover.Five.V1_3_4_5_11.speeds,Shifted.PhaseCover.Five.V1_3_4_5_18.speeds,Shifted.PhaseCover.Five.V1_3_4_5_19.speeds,Shifted.PhaseCover.Five.V1_3_4_5_6.speeds,Shifted.PhaseCover.Five.V1_3_4_5_7.speeds,Shifted.PhaseCover.Five.V1_3_4_5_8.speeds,Shifted.PhaseCover.Five.V1_3_4_5_9.speeds,Shifted.PhaseCover.Five.V1_3_4_6_8.speeds,Shifted.PhaseCover.Five.V1_3_4_7_10.speeds,Shifted.PhaseCover.Five.V1_3_4_7_14.speeds,Shifted.PhaseCover.Five.V1_3_4_7_8.speeds,Shifted.PhaseCover.Five.V1_3_4_8_10.speeds,Shifted.PhaseCover.Five.V1_3_4_8_11.speeds,Shifted.PhaseCover.Five.V1_3_4_8_15.speeds,Shifted.PhaseCover.Five.V1_3_4_8_16.speeds,Shifted.PhaseCover.Five.V1_3_4_8_9.speeds,Shifted.PhaseCover.Five.V1_4_5_6_7.speeds,Shifted.PhaseCover.Five.V1_4_5_6_8.speeds,Shifted.PhaseCover.Five.V1_4_5_7_8.speeds,Shifted.PhaseCover.Five.V1_4_5_8_10.speeds,Shifted.PhaseCover.Five.V1_4_5_9_15.speeds,Shifted.PhaseCover.Five.V1_4_5_9_18.speeds,Shifted.PhaseCover.Five.V1_4_7_8_10.speeds,Shifted.PhaseCover.Five.V1_5_6_7_10.speeds,Shifted.PhaseCover.Five.V1_5_6_7_11.speeds,Shifted.PhaseCover.Five.V1_5_6_7_14.speeds,Shifted.PhaseCover.Five.V1_6_7_12_14.speeds,Shifted.PhaseCover.Five.V1_6_7_13_26.speeds,Shifted.PhaseCover.Five.V1_6_7_8_12.speeds,Shifted.PhaseCover.Five.V1_6_7_8_15.speeds,Shifted.PhaseCover.Five.V1_6_7_8_16.speeds,Shifted.PhaseCover.Five.V1_7_8_15_22.speeds,Shifted.PhaseCover.Five.V1_7_8_9_14.speeds,Shifted.PhaseCover.Five.V1_7_8_9_18.speeds,Shifted.PhaseCover.Five.V1_8_9_10_16.speeds,Shifted.PhaseCover.Five.V1_8_9_10_20.speeds,Shifted.PhaseCover.Five.V1_9_10_11_18.speeds,Shifted.PhaseCover.Five.V1_9_10_11_21.speeds,Shifted.PhaseCover.Five.V1_9_10_11_22.speeds,Shifted.PhaseCover.Five.V2_3_4_5_6.speeds,Shifted.PhaseCover.Five.V2_3_4_5_8.speeds,Shifted.PhaseCover.Five.V2_3_5_6_10.speeds,Shifted.PhaseCover.Five.V2_3_5_6_7.speeds,Shifted.PhaseCover.Five.V2_3_5_7_12.speeds,Shifted.PhaseCover.Five.V2_3_5_7_15.speeds,Shifted.PhaseCover.Five.V2_3_5_8_16.speeds,Shifted.PhaseCover.Five.V2_3_6_8_13.speeds,Shifted.PhaseCover.Five.V2_4_11_13_24.speeds,Shifted.PhaseCover.Five.V2_4_25_27_50.speeds,Shifted.PhaseCover.Five.V2_4_5_7_14.speeds,Shifted.PhaseCover.Five.V2_4_9_11_20.speeds,Shifted.PhaseCover.Five.V2_5_7_9_18.speeds,Shifted.PhaseCover.Five.V2_6_27_29_31.speeds,Shifted.PhaseCover.Five.V2_7_9_11_14.speeds,Shifted.PhaseCover.Five.V2_7_9_11_22.speeds,Shifted.PhaseCover.Five.V2_7_9_16_25.speeds,Shifted.PhaseCover.Five.V2_9_11_13_18.speeds,Shifted.PhaseCover.Five.V2_9_11_13_26.speeds,Shifted.PhaseCover.Five.V2_9_11_20_40.speeds,Shifted.PhaseCover.Five.V3_10_13_16_20.speeds,Shifted.PhaseCover.Five.V3_11_14_17_22.speeds,Shifted.PhaseCover.Five.V3_11_14_17_25.speeds,Shifted.PhaseCover.Five.V3_11_14_17_34.speeds,Shifted.PhaseCover.Five.V3_13_16_19_26.speeds,Shifted.PhaseCover.Five.V3_14_17_20_40.speeds,Shifted.PhaseCover.Five.V3_16_19_22_32.speeds,Shifted.PhaseCover.Five.V3_17_20_23_26.speeds,Shifted.PhaseCover.Five.V3_17_20_23_34.speeds,Shifted.PhaseCover.Five.V3_4_7_11_22.speeds,Shifted.PhaseCover.Five.V3_4_7_8_10.speeds,Shifted.PhaseCover.Five.V3_5_6_8_13.speeds,Shifted.PhaseCover.Five.V3_5_8_10_11.speeds,Shifted.PhaseCover.Five.V3_5_8_13_26.speeds,Shifted.PhaseCover.Five.V3_6_10_13_23.speeds,Shifted.PhaseCover.Five.V3_6_14_17_31.speeds,Shifted.PhaseCover.Five.V3_6_16_19_35.speeds,Shifted.PhaseCover.Five.V3_6_20_23_43.speeds,Shifted.PhaseCover.Five.V3_6_23_26_49.speeds,Shifted.PhaseCover.Five.V3_6_8_11_19.speeds,Shifted.PhaseCover.Five.V3_7_10_17_34.speeds,Shifted.PhaseCover.Five.V3_8_11_14_16.speeds,Shifted.PhaseCover.Five.V3_8_11_19_38.speeds,Shifted.PhaseCover.Five.V3_9_20_23_26.speeds,Shifted.PhaseCover.Five.V4_13_17_21_25.speeds,Shifted.PhaseCover.Five.V4_30_35_39_74.speeds,Shifted.PhaseCover.Five.V4_41_45_52_86.speeds,Shifted.PhaseCover.Five.V4_5_9_10_13.speeds,Shifted.PhaseCover.Five.V4_5_9_13_26.speeds,Shifted.PhaseCover.Five.V4_7_11_15_30.speeds,Shifted.PhaseCover.Five.V4_7_8_11_18.speeds,Shifted.PhaseCover.Five.V5_10_11_16_27.speeds,Shifted.PhaseCover.Five.V5_10_12_17_29.speeds,Shifted.PhaseCover.Five.V5_10_13_18_31.speeds,Shifted.PhaseCover.Five.V5_11_16_21_22.speeds,Shifted.PhaseCover.Five.V5_12_17_22_24.speeds,Shifted.PhaseCover.Five.V5_13_18_23_26.speeds,Shifted.PhaseCover.Five.V5_6_11_12_16.speeds,Shifted.PhaseCover.Five.V5_6_11_16_32.speeds,Shifted.PhaseCover.Five.V5_6_11_17_18.speeds,Shifted.PhaseCover.Five.V5_7_10_12_19.speeds,Shifted.PhaseCover.Five.V5_7_12_14_17.speeds,Shifted.PhaseCover.Five.V5_7_12_19_38.speeds,Shifted.PhaseCover.Five.V5_8_10_13_21.speeds,Shifted.PhaseCover.Five.V5_8_13_16_18.speeds,Shifted.PhaseCover.Five.V5_8_13_18_36.speeds,Shifted.PhaseCover.Five.V5_9_14_18_19.speeds,Shifted.PhaseCover.Five.V6_11_12_17_28.speeds,Shifted.PhaseCover.Five.V6_11_17_22_23.speeds,Shifted.PhaseCover.Five.V6_11_17_22_34.speeds,Shifted.PhaseCover.Five.V6_12_13_19_32.speeds,Shifted.PhaseCover.Five.V6_12_17_23_40.speeds,Shifted.PhaseCover.Five.V6_13_19_25_26.speeds,Shifted.PhaseCover.Five.V6_18_24_25_30.speeds,Shifted.PhaseCover.Five.V6_7_12_13_20.speeds,Shifted.PhaseCover.Five.V6_7_13_19_38.speeds,Shifted.PhaseCover.Five.V7_10_14_17_27.speeds,Shifted.PhaseCover.Five.V7_10_17_20_24.speeds,Shifted.PhaseCover.Five.V7_14_17_24_34.speeds,Shifted.PhaseCover.Five.V7_14_17_24_41.speeds,Shifted.PhaseCover.Five.V7_8_14_15_23.speeds,Shifted.PhaseCover.Five.V7_8_15_16_22.speeds,Shifted.PhaseCover.Five.V7_9_16_18_23.speeds,Shifted.PhaseCover.Five.V8_11_16_19_30.speeds,Shifted.PhaseCover.Five.V8_11_19_22_27.speeds,Shifted.PhaseCover.Five.V8_9_17_18_25.speeds,Shifted.PhaseCover.Five.V9_11_18_20_31.speeds,Shifted.PhaseCover.Five.V9_11_20_22_29.speeds,Shifted.PhaseCover.Five.V9_14_18_23_37.speeds,Shifted.PhaseCover.Five.V9_42_50_59_68.speeds]
+theorem every_example {v : Fin 5 → ℕ} (h : v∈examples) : ∀ s : Fin 5 → ℝ,∃ t : ℝ,∀ i,Safe (1/6) (s i+(v i:ℝ)*t) := by
+  simp only [examples,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact Shifted.PhaseCover.Five.V1_10_11_12_20.good
+  · exact Shifted.PhaseCover.Five.V1_11_12_13_26.good
+  · exact Shifted.PhaseCover.Five.V1_12_13_14_24.good
+  · exact Shifted.PhaseCover.Five.V1_12_13_14_27.good
+  · exact Shifted.PhaseCover.Five.V1_12_13_14_28.good
+  · exact Shifted.PhaseCover.Five.V1_12_13_24_26.good
+  · exact Shifted.PhaseCover.Five.V1_12_13_25_50.good
+  · exact Shifted.PhaseCover.Five.V1_14_15_16_28.good
+  · exact Shifted.PhaseCover.Five.V1_16_17_18_32.good
+  · exact Shifted.PhaseCover.Five.V1_17_18_19_38.good
+  · exact Shifted.PhaseCover.Five.V1_18_19_20_36.good
+  · exact Shifted.PhaseCover.Five.V1_2_11_12_23.good
+  · exact Shifted.PhaseCover.Five.V1_2_12_13_25.good
+  · exact Shifted.PhaseCover.Five.V1_2_14_15_29.good
+  · exact Shifted.PhaseCover.Five.V1_2_16_17_33.good
+  · exact Shifted.PhaseCover.Five.V1_2_18_19_37.good
+  · exact Shifted.PhaseCover.Five.V1_2_3_4_14.good
+  · exact Shifted.PhaseCover.Five.V1_2_3_4_15.good
+  · exact Shifted.PhaseCover.Five.V1_2_3_4_6.good
+  · exact Shifted.PhaseCover.Five.V1_2_3_4_7.good
+  · exact Shifted.PhaseCover.Five.V1_2_3_4_8.good
+  · exact Shifted.PhaseCover.Five.V1_2_3_5_10.good
+  · exact Shifted.PhaseCover.Five.V1_2_3_5_6.good
+  · exact Shifted.PhaseCover.Five.V1_2_3_5_8.good
+  · exact Shifted.PhaseCover.Five.V1_2_4_5_10.good
+  · exact Shifted.PhaseCover.Five.V1_2_5_6_10.good
+  · exact Shifted.PhaseCover.Five.V1_2_5_6_11.good
+  · exact Shifted.PhaseCover.Five.V1_2_6_7_12.good
+  · exact Shifted.PhaseCover.Five.V1_2_6_7_13.good
+  · exact Shifted.PhaseCover.Five.V1_2_7_8_16.good
+  · exact Shifted.PhaseCover.Five.V1_2_8_9_17.good
+  · exact Shifted.PhaseCover.Five.V1_2_9_10_19.good
+  · exact Shifted.PhaseCover.Five.V1_3_19_20_21.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_5_10.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_5_11.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_5_18.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_5_19.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_5_6.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_5_7.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_5_8.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_5_9.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_6_8.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_7_10.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_7_14.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_7_8.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_8_10.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_8_11.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_8_15.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_8_16.good
+  · exact Shifted.PhaseCover.Five.V1_3_4_8_9.good
+  · exact Shifted.PhaseCover.Five.V1_4_5_6_7.good
+  · exact Shifted.PhaseCover.Five.V1_4_5_6_8.good
+  · exact Shifted.PhaseCover.Five.V1_4_5_7_8.good
+  · exact Shifted.PhaseCover.Five.V1_4_5_8_10.good
+  · exact Shifted.PhaseCover.Five.V1_4_5_9_15.good
+  · exact Shifted.PhaseCover.Five.V1_4_5_9_18.good
+  · exact Shifted.PhaseCover.Five.V1_4_7_8_10.good
+  · exact Shifted.PhaseCover.Five.V1_5_6_7_10.good
+  · exact Shifted.PhaseCover.Five.V1_5_6_7_11.good
+  · exact Shifted.PhaseCover.Five.V1_5_6_7_14.good
+  · exact Shifted.PhaseCover.Five.V1_6_7_12_14.good
+  · exact Shifted.PhaseCover.Five.V1_6_7_13_26.good
+  · exact Shifted.PhaseCover.Five.V1_6_7_8_12.good
+  · exact Shifted.PhaseCover.Five.V1_6_7_8_15.good
+  · exact Shifted.PhaseCover.Five.V1_6_7_8_16.good
+  · exact Shifted.PhaseCover.Five.V1_7_8_15_22.good
+  · exact Shifted.PhaseCover.Five.V1_7_8_9_14.good
+  · exact Shifted.PhaseCover.Five.V1_7_8_9_18.good
+  · exact Shifted.PhaseCover.Five.V1_8_9_10_16.good
+  · exact Shifted.PhaseCover.Five.V1_8_9_10_20.good
+  · exact Shifted.PhaseCover.Five.V1_9_10_11_18.good
+  · exact Shifted.PhaseCover.Five.V1_9_10_11_21.good
+  · exact Shifted.PhaseCover.Five.V1_9_10_11_22.good
+  · exact Shifted.PhaseCover.Five.V2_3_4_5_6.good
+  · exact Shifted.PhaseCover.Five.V2_3_4_5_8.good
+  · exact Shifted.PhaseCover.Five.V2_3_5_6_10.good
+  · exact Shifted.PhaseCover.Five.V2_3_5_6_7.good
+  · exact Shifted.PhaseCover.Five.V2_3_5_7_12.good
+  · exact Shifted.PhaseCover.Five.V2_3_5_7_15.good
+  · exact Shifted.PhaseCover.Five.V2_3_5_8_16.good
+  · exact Shifted.PhaseCover.Five.V2_3_6_8_13.good
+  · exact Shifted.PhaseCover.Five.V2_4_11_13_24.good
+  · exact Shifted.PhaseCover.Five.V2_4_25_27_50.good
+  · exact Shifted.PhaseCover.Five.V2_4_5_7_14.good
+  · exact Shifted.PhaseCover.Five.V2_4_9_11_20.good
+  · exact Shifted.PhaseCover.Five.V2_5_7_9_18.good
+  · exact Shifted.PhaseCover.Five.V2_6_27_29_31.good
+  · exact Shifted.PhaseCover.Five.V2_7_9_11_14.good
+  · exact Shifted.PhaseCover.Five.V2_7_9_11_22.good
+  · exact Shifted.PhaseCover.Five.V2_7_9_16_25.good
+  · exact Shifted.PhaseCover.Five.V2_9_11_13_18.good
+  · exact Shifted.PhaseCover.Five.V2_9_11_13_26.good
+  · exact Shifted.PhaseCover.Five.V2_9_11_20_40.good
+  · exact Shifted.PhaseCover.Five.V3_10_13_16_20.good
+  · exact Shifted.PhaseCover.Five.V3_11_14_17_22.good
+  · exact Shifted.PhaseCover.Five.V3_11_14_17_25.good
+  · exact Shifted.PhaseCover.Five.V3_11_14_17_34.good
+  · exact Shifted.PhaseCover.Five.V3_13_16_19_26.good
+  · exact Shifted.PhaseCover.Five.V3_14_17_20_40.good
+  · exact Shifted.PhaseCover.Five.V3_16_19_22_32.good
+  · exact Shifted.PhaseCover.Five.V3_17_20_23_26.good
+  · exact Shifted.PhaseCover.Five.V3_17_20_23_34.good
+  · exact Shifted.PhaseCover.Five.V3_4_7_11_22.good
+  · exact Shifted.PhaseCover.Five.V3_4_7_8_10.good
+  · exact Shifted.PhaseCover.Five.V3_5_6_8_13.good
+  · exact Shifted.PhaseCover.Five.V3_5_8_10_11.good
+  · exact Shifted.PhaseCover.Five.V3_5_8_13_26.good
+  · exact Shifted.PhaseCover.Five.V3_6_10_13_23.good
+  · exact Shifted.PhaseCover.Five.V3_6_14_17_31.good
+  · exact Shifted.PhaseCover.Five.V3_6_16_19_35.good
+  · exact Shifted.PhaseCover.Five.V3_6_20_23_43.good
+  · exact Shifted.PhaseCover.Five.V3_6_23_26_49.good
+  · exact Shifted.PhaseCover.Five.V3_6_8_11_19.good
+  · exact Shifted.PhaseCover.Five.V3_7_10_17_34.good
+  · exact Shifted.PhaseCover.Five.V3_8_11_14_16.good
+  · exact Shifted.PhaseCover.Five.V3_8_11_19_38.good
+  · exact Shifted.PhaseCover.Five.V3_9_20_23_26.good
+  · exact Shifted.PhaseCover.Five.V4_13_17_21_25.good
+  · exact Shifted.PhaseCover.Five.V4_30_35_39_74.good
+  · exact Shifted.PhaseCover.Five.V4_41_45_52_86.good
+  · exact Shifted.PhaseCover.Five.V4_5_9_10_13.good
+  · exact Shifted.PhaseCover.Five.V4_5_9_13_26.good
+  · exact Shifted.PhaseCover.Five.V4_7_11_15_30.good
+  · exact Shifted.PhaseCover.Five.V4_7_8_11_18.good
+  · exact Shifted.PhaseCover.Five.V5_10_11_16_27.good
+  · exact Shifted.PhaseCover.Five.V5_10_12_17_29.good
+  · exact Shifted.PhaseCover.Five.V5_10_13_18_31.good
+  · exact Shifted.PhaseCover.Five.V5_11_16_21_22.good
+  · exact Shifted.PhaseCover.Five.V5_12_17_22_24.good
+  · exact Shifted.PhaseCover.Five.V5_13_18_23_26.good
+  · exact Shifted.PhaseCover.Five.V5_6_11_12_16.good
+  · exact Shifted.PhaseCover.Five.V5_6_11_16_32.good
+  · exact Shifted.PhaseCover.Five.V5_6_11_17_18.good
+  · exact Shifted.PhaseCover.Five.V5_7_10_12_19.good
+  · exact Shifted.PhaseCover.Five.V5_7_12_14_17.good
+  · exact Shifted.PhaseCover.Five.V5_7_12_19_38.good
+  · exact Shifted.PhaseCover.Five.V5_8_10_13_21.good
+  · exact Shifted.PhaseCover.Five.V5_8_13_16_18.good
+  · exact Shifted.PhaseCover.Five.V5_8_13_18_36.good
+  · exact Shifted.PhaseCover.Five.V5_9_14_18_19.good
+  · exact Shifted.PhaseCover.Five.V6_11_12_17_28.good
+  · exact Shifted.PhaseCover.Five.V6_11_17_22_23.good
+  · exact Shifted.PhaseCover.Five.V6_11_17_22_34.good
+  · exact Shifted.PhaseCover.Five.V6_12_13_19_32.good
+  · exact Shifted.PhaseCover.Five.V6_12_17_23_40.good
+  · exact Shifted.PhaseCover.Five.V6_13_19_25_26.good
+  · exact Shifted.PhaseCover.Five.V6_18_24_25_30.good
+  · exact Shifted.PhaseCover.Five.V6_7_12_13_20.good
+  · exact Shifted.PhaseCover.Five.V6_7_13_19_38.good
+  · exact Shifted.PhaseCover.Five.V7_10_14_17_27.good
+  · exact Shifted.PhaseCover.Five.V7_10_17_20_24.good
+  · exact Shifted.PhaseCover.Five.V7_14_17_24_34.good
+  · exact Shifted.PhaseCover.Five.V7_14_17_24_41.good
+  · exact Shifted.PhaseCover.Five.V7_8_14_15_23.good
+  · exact Shifted.PhaseCover.Five.V7_8_15_16_22.good
+  · exact Shifted.PhaseCover.Five.V7_9_16_18_23.good
+  · exact Shifted.PhaseCover.Five.V8_11_16_19_30.good
+  · exact Shifted.PhaseCover.Five.V8_11_19_22_27.good
+  · exact Shifted.PhaseCover.Five.V8_9_17_18_25.good
+  · exact Shifted.PhaseCover.Five.V9_11_18_20_31.good
+  · exact Shifted.PhaseCover.Five.V9_11_20_22_29.good
+  · exact Shifted.PhaseCover.Five.V9_14_18_23_37.good
+  · exact Shifted.PhaseCover.Five.V9_42_50_59_68.good
+end Shifted.PhaseCover.Five

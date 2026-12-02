@@ -1,0 +1,3 @@
+Three Apache-2.0 Lean source files by Ralf Stephan, from [the-omega-institute/trureturing, commit 687878cf](https://github.com/the-omega-institute/trureturing/tree/687878cf845802aba2692eeb304cb960d1306431/D5/S3/Arith/AbsoluteValues/Heights). The two package-local imports are redirected to this vendored path. The upstream module headers and license are retained.
+
+For Lean 4.36, two set arguments for the minimum-of-gauge proof are given explicit types. The closedness theorem and proof-local instance bindings follow their current spellings. The mathematical statements are unchanged from the identified upstream revision.
