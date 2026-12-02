@@ -1,4 +1,4 @@
-"""Check that the new sharp proof removes just the standard tuple's native decision."""
+"""Audit the published Lean theorems for unexpected axioms."""
 
 from pathlib import Path
 import re
@@ -15,7 +15,7 @@ def normalize(name):
     return PRIVATE_PREFIX.sub("", name.strip().rstrip("✝"))
 
 
-def check(report):
+def check(report, canonical_only=False):
     axioms = {}
     for name, raw in REPORT.findall(report):
         short_name = name[len("Shifted."):]
@@ -31,6 +31,9 @@ def check(report):
         "five_sharp_universal_clearance": 1524,
         "five_sharp_universal_clearance_kernel_canonical": 1523,
     }
+    if canonical_only:
+        counts = {"canonicalSharpKernel": 0, "canonical_upper": 0, "canonical_is_bad": 0}
+
     for name, expected in counts.items():
         if name not in axioms:
             raise ValueError(f"Missing axiom report for Shifted.{name}")
@@ -40,24 +43,25 @@ def check(report):
         if len(native) != expected:
             raise ValueError(f"Expected {expected} native decisions for Shifted.{name}, got {len(native)}")
 
-    classification = axioms["five_all_positive_real_speeds"]
-    if axioms["five_unique_exception"] != classification:
-        raise ValueError("Integer and real classification have different axiom sets")
-    if axioms["canonicalSharp"] != STANDARD | {CANONICAL_NATIVE}:
-        raise ValueError("Original standard-tuple bound has unexpected axioms")
-    if axioms["five_sharp_universal_clearance_kernel_canonical"] != classification:
-        raise ValueError("Kernel-certified sharp theorem differs from the classification's axiom set")
-    if axioms["five_sharp_universal_clearance"] != classification | {CANONICAL_NATIVE}:
-        raise ValueError("Original sharp theorem has unexpected axioms")
+    if not canonical_only:
+        classification = axioms["five_all_positive_real_speeds"]
+        if axioms["five_unique_exception"] != classification:
+            raise ValueError("Integer and real classification have different axiom sets")
+        if axioms["canonicalSharp"] != STANDARD | {CANONICAL_NATIVE}:
+            raise ValueError("Original standard-tuple bound has unexpected axioms")
+        if axioms["five_sharp_universal_clearance_kernel_canonical"] != classification:
+            raise ValueError("Kernel-certified sharp theorem differs from the classification's axiom set")
+        if axioms["five_sharp_universal_clearance"] != classification | {CANONICAL_NATIVE}:
+            raise ValueError("Original sharp theorem has unexpected axioms")
 
     for name, native_count in counts.items():
         print(f"Shifted.{name}: {len(STANDARD)} standard axioms, {native_count} native decisions")
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("Usage: check_axioms.py <Lean audit log>")
+    if len(sys.argv) != 2 and (len(sys.argv) != 3 or sys.argv[2] != "--canonical-only"):
+        raise SystemExit("Usage: check_axioms.py <Lean audit log> [--canonical-only]")
     try:
-        check(Path(sys.argv[1]).read_text(encoding="utf-8"))
+        check(Path(sys.argv[1]).read_text(encoding="utf-8"), canonical_only=len(sys.argv) == 3)
     except ValueError as error:
         raise SystemExit(str(error)) from error
