@@ -1,0 +1,56 @@
+name: Lean verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Rebuild and audit the full classification and atlas
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  canonical:
+    name: Standard tuple — build and axiom audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Install Elan and the pinned Lean toolchain
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/35628cce104e81a25514c4dcd224491351145818/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch Mathlib dependencies for the standard tuple
+        run: |
+          lake --version
+          lake exe cache get $(sed -nE 's/^public import (Mathlib\..*)$/\1/p' Shifted.lean Shifted/PhaseCover/Core.lean)
+      - name: Rebuild and audit the standard tuple
+        run: |
+          lake build +Shifted.CanonicalSharpKernel
+          lake env lean -DwarningAsError=true AuditCanonical.lean | tee canonical-axioms.log
+          python3 scripts/check_axioms.py canonical-axioms.log --canonical-only
+          lake env leanchecker -v Shifted.CanonicalSharpKernel
+          python3 -B scripts/rebuild_sharp_certificate.py
+
+  full:
+    name: Full classification — source replay and axiom audit
+    if: github.event_name == 'workflow_dispatch' && inputs.full
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      LEAN_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Install Elan and the pinned Lean toolchain
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/35628cce104e81a25514c4dcd224491351145818/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Rebuild the atlas and audit the full results
+        run: ./verify.sh
