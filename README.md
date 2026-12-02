@@ -12,7 +12,7 @@ Blanco, Criado and Santos previously proved the exact value and exhibited a wors
 
 ## Verification
 
-**Global classification CI status (2 December 2026).** When this note was posted, the global classification had yet to complete a fresh end-to-end CI rebuild. The first full job for commit `9d8a17e` is linked below. Its scope includes rebuilding the project’s atlas from source, auditing all six declarations, and replaying the full import closure. The standard-tuple job passed separately. [Full job and live log](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868497) · [Standard-tuple result](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46916506137/job/143585868998)
+**Full CI rebuild passed on 2 December 2026.** GitHub Actions rebuilt the global classification from a fresh checkout of [`544a6a5`](https://github.com/Aoireumhal/shifted-five-runners/commit/544a6a5cac1652150634df6dbc270e0cf022f799) in 1 h 56 min 32 s. It compiled all 1,133 five-speed atlas modules and 90 lower-dimensional atlas modules, checked the coverage tables for all ten primes, audited six declarations, and completed the full `leanchecker --fresh` replay from `Shifted.KernelSharp`. [Full rebuild and log](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947093) · [Standard-tuple check](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947327)
 
 To check the exceptional ray with Python 3, run the following command. It regenerates all 217 nodes of the exact rational phase certificate and compares them byte for byte with the published data.
 
