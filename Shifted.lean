@@ -239,6 +239,9 @@ theorem canonical_attains :
 def Good (v : Fin 5 → ℕ) : Prop :=
   ∀ s : Fin 5 → ℝ, ∃ t : ℝ, ∀ i, Safe (1/6) (s i + (v i:ℝ)*t)
 
+/-- Clearance for an arbitrary (possibly noncommensurable) real velocity vector. -/
+def RealGoodAt (v : Fin 5 → ℝ) (r : ℝ) := ∀ s : Fin 5 → ℝ, ∃ t : ℝ, ∀ i, Safe r (s i+v i*t)
+
 def Primitive (v : Fin 5 → ℕ) : Prop :=
   ∀ d : ℕ, (∀ i, d ∣ v i) → d = 1
 

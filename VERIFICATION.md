@@ -1,5 +1,24 @@
 # Verification record · 复验记录
 
+## Continuous verification · 持续验证
+
+[Lean verification](.github/workflows/lean.yml) rebuilds the standard-tuple proof on every push and pull request using Lean 4.36.0. It checks the all-phase lower bound at `15/94`, the matching upper-bound witness, and failure at `1/6`. Each declaration uses `propext`, `Classical.choice` and `Quot.sound`, with zero native decisions. The job also reproduces the published 217-node rational certificate byte for byte.
+
+每次推送和拉取请求会使用 Lean 4.36.0 重编译标准速度组的证明，审计任意初相位的 `15/94` 下界、达到相同上界的反例相位，以及 `1/6` 间距的失败。三项声明各只使用上述三个 Lean 标准公理，原生判定数为零。工作流还会逐字节再生发布的 217 节点有理数证书。
+
+```sh
+lake exe cache get $(sed -nE 's/^public import (Mathlib\..*)$/\1/p' Shifted.lean Shifted/PhaseCover/Core.lean)
+lake build +Shifted.CanonicalSharpKernel
+lake env lean -DwarningAsError=true AuditCanonical.lean > canonical-axioms.log
+python3 scripts/check_axioms.py canonical-axioms.log --canonical-only
+lake env leanchecker -v Shifted.CanonicalSharpKernel
+python3 -B scripts/rebuild_sharp_certificate.py
+```
+
+The integer and real classifications and the universal sharp lower bound depend on the complete finite atlas. To rebuild from source and run the full audit and import-closure kernel replay, run `./verify.sh` locally or select `full` when manually starting the Lean verification workflow. The hosted full job has a six-hour limit. The local script can continue beyond that limit.
+
+整数分类、实数分类和全域锐下界依赖完整的有限图集。使用 `./verify.sh` 在本地重建并运行完整公理审计和导入闭包内核重放，也可以手动启动 Lean verification 工作流并选中 `full`。GitHub 托管的完整任务限时六小时，本地脚本可以继续运行。
+
 ## Release preparation · 发布包核对
 
 - Checked all 1,872 Lean proof modules and 253 files read by `include_str` against the previously verified proof tree. The only changes in those proof modules are three vendor modification notices. Checked that all project-local imports and bundled assets resolve.
@@ -10,9 +29,13 @@
 
 ## Kernel-checked standard tuple · 标准速度组的内核复验
 
-[KernelSharp.lean](Shifted/KernelSharp.lean) expresses the 217 certificate nodes as Lean constructors and checks them with `decide +kernel`. All 217 rows were reconstructed from the Lean literals and matched to the original certificate. The module compiled with Lean 4.36.0 against the release dependencies and passed `leanchecker -v Shifted.KernelSharp`. The existing theorem names and statements are retained.
+[CanonicalSharpKernel.lean](Shifted/CanonicalSharpKernel.lean) expresses the 217 certificate nodes as Lean constructors and checks them with `decide +kernel`. All 217 rows were reconstructed from the Lean literals and matched to the original certificate. The stand-alone module compiled with Lean 4.36.0 against the pinned Mathlib dependencies and passed `leanchecker -v Shifted.CanonicalSharpKernel`. The existing theorem names and statements are retained.
 
-[KernelSharp.lean](Shifted/KernelSharp.lean) 把原证书的 217 个节点写成 Lean 构造器，通过 `decide +kernel` 复验。从 Lean 源码还原出的 217 行均与原证书一致。新模块使用 Lean 4.36.0 和发布版依赖编译，并通过单模块内核重放。原声明的名称和命题保持原样。
+[CanonicalSharpKernel.lean](Shifted/CanonicalSharpKernel.lean) 把原证书的 217 个节点写成 Lean 构造器，通过 `decide +kernel` 复验。从 Lean 源码还原出的 217 行均与原证书一致。独立模块使用 Lean 4.36.0 和固定的 Mathlib 依赖编译，并通过单模块内核重放。原声明的名称和命题保持原样。
+
+After extracting the stand-alone module, the release sources of `Shifted.RealGap` and `Shifted.KernelSharp` were re-elaborated using previously compiled atlas dependencies. All six declarations in `Audit.lean` passed the axiom check.
+
+拆出独立模块后，使用先前编译的图集依赖重编译了发布版的 `Shifted.RealGap` 和 `Shifted.KernelSharp`，`Audit.lean` 中的六项声明均通过公理审计。
 
 ## Axiom audit · 公理审计
 

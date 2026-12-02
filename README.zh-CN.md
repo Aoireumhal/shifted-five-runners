@@ -1,5 +1,7 @@
 # 五速度错位孤独跑者问题
 
+**AI 参与说明。** 证明推导、Lean 形式化、核验脚本和中英文稿件主要由 OpenAI 的 Codex 完成。项目发起人确定研究方向并提出后续研究要求。
+
 [中文证明 PDF](paper/proof-v1.1.zh-CN.pdf)
 
 [English](README.md) · [中文证明](paper/proof.zh-CN.md) · [English proof](paper/proof.en.md) · [复验记录](VERIFICATION.md)
@@ -30,4 +32,16 @@ python3 -B scripts/rebuild_sharp_certificate.py
 
 项目固定使用 Lean 4.36.0 和 Mathlib v4.36.0。Ralf Stephan 编写的三个数的几何模块在适配后以 Apache 2.0 许可随项目提供。[上游来源与修改说明](Shifted/Vendor/Minkowski/SOURCE.md) · [许可证](Shifted/Vendor/Minkowski/LICENSE)
 
-本项目使用 AI 辅助推导和写作。复验记录列出机器检查的范围，本仓库发布研究稿。
+## 发布与验证记录
+
+默认 CI 重建标准五速度组的定理，审计三项声明，并重新生成 217 节点证书。若要重建全域分类及其 1,523 项原生计算，可在 Actions 中手动选择完整复验。 [查看自动验证记录](https://github.com/Aoireumhal/shifted-five-runners/actions/workflows/lean.yml)
+
+本项目以 GitHub 研究稿发布。仓库未列出本稿的 arXiv 编号或独立同行评审报告。以下提交可用于追溯公开版本。首次公开前的逐步推导仅在有同期记录时才能还原。
+
+- [首次公开证明与双语稿](https://github.com/Aoireumhal/shifted-five-runners/commit/d60638364592f5bbf9dcecf62a4d39825f80af4b)
+- [用普通 Lean 内核核对标准组全部 217 个证书节点](https://github.com/Aoireumhal/shifted-five-runners/commit/208705afa28451a34b6dc7f959c10dffd6f587dc)
+- [区分普通内核证明与全域分类的原生计算检查](https://github.com/Aoireumhal/shifted-five-runners/commit/340c25877c8020c86ad6cc03813a3f9e2188650b)
+
+[完整提交历史](https://github.com/Aoireumhal/shifted-five-runners/commits/main/) · [代码与稿件许可](LICENSE)
+
+项目原创代码依 Apache-2.0 许可，原创论文、图和说明依 CC BY 4.0 许可。

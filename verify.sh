@@ -28,7 +28,7 @@ python3 scripts/verify_native_atlas.py --jobs "$LEAN_NUM_THREADS"
 python3 scripts/verify_native_atlas.py --minor --jobs "$LEAN_NUM_THREADS"
 python3 scripts/verify_prime_tables.py
 python3 scripts/verify_census_lean.py
-lake build +Shifted.IrrationalSpeeds +Shifted.PhaseCover.Sharp
+lake build +Shifted.IrrationalSpeeds +Shifted.CanonicalSharpKernel
 
 # Keep the checked finite census in place when elaborating the final modules.
 build_lib=.lake/build/lib/lean/Shifted

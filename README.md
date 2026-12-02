@@ -1,5 +1,7 @@
 # The shifted lonely runner problem for five speeds
 
+**AI contribution.** OpenAI’s Codex did most of the proof development, Lean formalization, verification scripting, and drafting in English and Chinese. The project initiator directed the research and requested follow-up investigations.
+
 [Chinese proof (PDF)](paper/proof-v1.1.zh-CN.pdf)
 
 [中文](README.zh-CN.md) · [Proof](paper/proof.en.md) · [中文证明](paper/proof.zh-CN.md) · [Verification record](VERIFICATION.md)
@@ -30,4 +32,16 @@ The integer classification, real classification and strongest universal sharp th
 
 The build pins Lean 4.36.0 and Mathlib v4.36.0. Three adapted geometry-of-numbers modules by Ralf Stephan are provided under Apache 2.0. [Upstream and changes](Shifted/Vendor/Minkowski/SOURCE.md) · [License](Shifted/Vendor/Minkowski/LICENSE)
 
-The proof development and exposition used AI assistance. The verification records describe machine checks. This repository is a public research manuscript.
+## Publication and verification history
+
+The default CI job rebuilds the standard five-speed theorem, audits three declarations, and regenerates the 217-node certificate. Select the full replay in the Actions tab to rebuild the global classification and its 1,523 native decisions. [GitHub Actions runs](https://github.com/Aoireumhal/shifted-five-runners/actions/workflows/lean.yml)
+
+The manuscript is public on GitHub. This repository lists no arXiv identifier or independent peer-review report for this manuscript. The commits below document public revisions. The first public snapshot sets the limit of what Git history can establish about earlier work.
+
+- [First public proof and bilingual manuscript](https://github.com/Aoireumhal/shifted-five-runners/commit/d60638364592f5bbf9dcecf62a4d39825f80af4b)
+- [Check all 217 canonical certificate nodes with the ordinary Lean kernel](https://github.com/Aoireumhal/shifted-five-runners/commit/208705afa28451a34b6dc7f959c10dffd6f587dc)
+- [Separate the standard-kernel proof from the native checks in the global classification](https://github.com/Aoireumhal/shifted-five-runners/commit/340c25877c8020c86ad6cc03813a3f9e2188650b)
+
+[Full commit history](https://github.com/Aoireumhal/shifted-five-runners/commits/main/) · [License terms](LICENSE)
+
+Project-authored software is available under Apache-2.0. Original manuscripts, figures, and documentation are available under CC BY 4.0.
