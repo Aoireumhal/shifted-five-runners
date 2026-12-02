@@ -5,9 +5,6 @@ namespace Shifted
 noncomputable section
 open scoped BigOperators
 
-/-- Clearance for an arbitrary (possibly noncommensurable) real velocity vector. -/
-def RealGoodAt (v : Fin 5 → ℝ) (r : ℝ) := ∀ s : Fin 5 → ℝ, ∃ t : ℝ, ∀ i, Safe r (s i+v i*t)
-
 /-- Perturbing an already safe point costs at most the perturbation size. -/
 theorem safe_perturbation {r e x z : ℝ} (safe : Safe r x) (bound : |z|≤e) : Safe (r-e) (x+z) := by
   obtain ⟨k,h1,h2⟩ := safe
