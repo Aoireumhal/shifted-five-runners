@@ -10,9 +10,15 @@
 
 Blanco、Criado 和 Santos 已在命题 5.11 算出标准速度组的准确值，并给出达到该值的最坏相位。本项目提供全局唯一性的计算机辅助证明，在 Lean 中独立核验标准速度组，并证明正实速度的分类。[原论文](https://doi.org/10.1007/s13163-026-00609-0)
 
+## 最小的六个谱值
+
+五个不同正实速度在任意初相下能保证的共同安全距离，最小六个不同值依次是 **15/94、1/6、14/83、35/202、15/86、3/17**。按共同缩放与重排，共有 26 类速度取到这些值。其余速度组一律至少为 353/2000。谱的第一聚点为 1/5。[取等速度组与证明](paper/spectrum.zh-CN.md) · [谱的导集论文 PDF](paper/shifted-spectrum-topology.pdf)
+
+运行 `bash scripts/verify_spectrum.sh` 可重放保存的有理数证书。完整有限扫描入口及导集定理的解析证明见[深化稿](paper/spectrum.zh-CN.md)。
+
 ## 复验
 
-**全域分类已于 2026 年 12 月 2 日通过全量 CI 冷启动重建。** GitHub Actions 从干净检出的提交 [`544a6a5`](https://github.com/Aoireumhal/shifted-five-runners/commit/544a6a5cac1652150634df6dbc270e0cf022f799) 开始，耗时 1 小时 56 分 32 秒。它编译了全部 1,133 个五速度图集模块和 90 个低维图集模块，核验了十个素数的覆盖表，审计了六项声明，并从 `Shifted.KernelSharp` 完成了全导入闭包的 `leanchecker --fresh` 内核重放。[全量重建日志](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947093) · [标准速度组核验](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947327)
+**1/6 门槛的基础全域分类已于 2026 年 12 月 2 日通过全量 Lean CI 冷启动重建。** GitHub Actions 从干净检出的提交 [`544a6a5`](https://github.com/Aoireumhal/shifted-five-runners/commit/544a6a5cac1652150634df6dbc270e0cf022f799) 开始，耗时 1 小时 56 分 32 秒。它编译了全部 1,133 个五速度图集模块和 90 个低维图集模块，核验了十个素数的覆盖表，审计了六项声明，并从 `Shifted.KernelSharp` 完成了全导入闭包的 `leanchecker --fresh` 内核重放。[全量重建日志](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947093) · [标准速度组核验](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947327)
 
 要复核例外速度组的锐界，只需 Python 3。以下命令以有理数重新生成全部 217 个证书节点，并与发布数据逐字节比对。
 

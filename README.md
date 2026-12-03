@@ -10,9 +10,15 @@ For five distinct positive speeds, every initial phase admits a time with all fi
 
 Blanco, Criado and Santos previously proved the exact value and exhibited a worst phase for $`(1,2,3,4,5)`$ in Proposition 5.11. This project gives a computer-assisted proof of global uniqueness, independently checks the standard tuple in Lean, and proves the real-speed statement. [Original paper](https://doi.org/10.1007/s13163-026-00609-0)
 
+## The six smallest spectrum values
+
+For all five distinct positive real speeds and arbitrary starting phases, the first six distinct worst-phase guarantees are **15/94, 1/6, 14/83, 35/202, 15/86 and 3/17**. They occur on exactly 26 speed classes up to rescaling and permutation. Every other class has guarantee at least 353/2000. The first accumulation point is 1/5. [Equality cases and proof](paper/spectrum.en.md) · [Topology of the spectrum (PDF)](paper/shifted-spectrum-topology.pdf)
+
+Run `bash scripts/verify_spectrum.sh` to replay the saved rational certificates. The full finite scans and the written proof of the derived sets are documented in the [supplement](paper/spectrum.en.md).
+
 ## Verification
 
-**Full CI rebuild passed on 2 December 2026.** GitHub Actions rebuilt the global classification from a fresh checkout of [`544a6a5`](https://github.com/Aoireumhal/shifted-five-runners/commit/544a6a5cac1652150634df6dbc270e0cf022f799) in 1 h 56 min 32 s. It compiled all 1,133 five-speed atlas modules and 90 lower-dimensional atlas modules, checked the coverage tables for all ten primes, audited six declarations, and completed the full `leanchecker --fresh` replay from `Shifted.KernelSharp`. [Full rebuild and log](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947093) · [Standard-tuple check](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947327)
+**Full Lean CI for the base theorem passed on 2 December 2026.** GitHub Actions rebuilt the global classification at the 1/6 threshold from a fresh checkout of [`544a6a5`](https://github.com/Aoireumhal/shifted-five-runners/commit/544a6a5cac1652150634df6dbc270e0cf022f799) in 1 h 56 min 32 s. It compiled all 1,133 five-speed atlas modules and 90 lower-dimensional atlas modules, checked the coverage tables for all ten primes, audited six declarations, and completed the full `leanchecker --fresh` replay from `Shifted.KernelSharp`. [Full rebuild and log](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947093) · [Standard-tuple check](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947327)
 
 To check the exceptional ray with Python 3, run the following command. It regenerates all 217 nodes of the exact rational phase certificate and compares them byte for byte with the published data.
 

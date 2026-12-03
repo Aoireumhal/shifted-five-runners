@@ -1,5 +1,11 @@
 # Verification record · 复验记录
 
+## Low-spectrum supplement · 低谱深化
+
+On 3 December 2026, `bash scripts/verify_spectrum.sh` replayed the saved rational certificates locally. This covered the 19 equality witnesses at 1/6, the saved phase trees through the sixth cutoff and the individual 5/28 example. The archived fifth and sixth census records each contain eight consecutive first-speed ranges. We checked their range coverage, the arithmetic of each stage, and the totals against the 71 and 116 distinct residual tuples respectively. These are records of earlier full computations. This publication check replayed the certificates and reconciled the records. [Scan records](paper/spectrum-scan-records.txt) · [Complete census commands and evidence](paper/spectrum.en.md)
+
+2026 年 12 月 3 日在本地重放了 `bash scripts/verify_spectrum.sh`，逐项检验了 1/6 的 19 组取等见证、直至第六个谱值的相位窗口证书和单组 5/28 的例子。第五、第六阈值各有八段以首速度划分的既有完整扫描记录。本轮核对了分段的连续性、各筛选步骤的计数与总数，并对照了去重后的 71 组、116 组残余速度。完整扫描数据取自先前的运行，本次发布核验重放了证书并核对记录。[分段扫描记录](paper/spectrum-scan-records.txt) · [完整扫描命令与证据](paper/spectrum.zh-CN.md)
+
 ## Continuous verification · 持续验证
 
 **Full CI rebuild passed on 2 December 2026.** GitHub Actions rebuilt the global classification from a fresh checkout of [`544a6a5`](https://github.com/Aoireumhal/shifted-five-runners/commit/544a6a5cac1652150634df6dbc270e0cf022f799) in 1 h 56 min 32 s. It compiled all 1,133 five-speed atlas modules and 90 lower-dimensional atlas modules, checked the coverage tables for all ten primes, audited six declarations, and completed the full `leanchecker --fresh` replay from `Shifted.KernelSharp`. [Full rebuild and log](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947093) · [Standard-tuple check](https://github.com/Aoireumhal/shifted-five-runners/actions/runs/46933019899/job/143646947327)
