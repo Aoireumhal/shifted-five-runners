@@ -1,0 +1,501 @@
+\documentclass[11pt]{article}
+\usepackage[top=.80in,bottom=.80in,left=.88in,right=.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Derived Sets of Shifted Lonely Runner Spectra}}
+\title{Derived Sets of Shifted Lonely Runner Spectra}
+\author{}
+\date{December 2, 2026}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\T}{\mathbb T}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Sge}[1]{S_{\ge #1}}
+\begin{document}
+\maketitle
+\vspace{-2em}
+\begin{abstract}
+For any number \(N\ge2\) of positive distinct speeds with arbitrary starting
+phases, the closed spectrum of values from rational ranks at least \(d<N\)
+has real order type \(\omega^{N-d}+1\). Its last nonempty derived set is
+\(\{1/2\}\). The preceding layer is the closed two-runner spectrum.
+We also give a reverse inclusion for subtori in coordinate general
+position and prove a sharp-order \(1/M\) rate for adding a fast runner.
+For five runners the first four ordinary derived sets have
+minima \(1/5,1/4,1/3,1/2\).
+\end{abstract}
+
+\section{Statements}
+Let \(N\ge2\), \(\T=\R/\Z\), and let \(\|\,\cdot\,\|_\T\) be distance to the nearest
+integer. For \(0<v_1<\cdots<v_N\) define
+\[
+\gamma(v)=\min_{s\in\T^N}\sup_{t\ge0}\min_i\|s_i+t v_i\|_\T.
+\]
+For fixed \(N\), write \(S_d\) for the shifted values of speeds of rational
+rank \(d\), and \(\Sge{d}=\bigcup_{e=d}^N S_e\) for the spectrum of rank
+at least \(d\). Set \(\Sge{d}=\varnothing\) if \(d>N\).
+For a real set \(E\), its ordinary derivative \(E'\) consists of limits
+of sequences of pairwise distinct values of \(E\). Put \(E^{(0)}=E\) and
+\(E^{(j+1)}=(E^{(j)})'\).
+
+\begin{theorem}\label{main}
+For \(1\le d\le N\) one has
+\[
+\overline{S_d}=\Sge{d},\qquad S_d^{(j)}\subseteq\Sge{d+j}\quad(j\ge0).
+\]
+The ordinary derivatives of \(\Sge{d}\) and \(S_d\) agree from the
+first derivative on. The set \(\Sge{d}\) is compact, and all of its
+accumulations occur from smaller values. For \(d<N\), its order type
+in the usual real order is \(\omega^{N-d}+1\).
+For all \(1\le d\le N\) one has
+\[
+(\Sge{d})^{(N-d)}=\{1/2\},\qquad
+(\Sge{d})^{(N-d+1)}=\varnothing .
+\]
+For \(d<N\), the preceding layer is
+\[
+(\Sge{d})^{(N-d-1)}
+=\{1/2-1/(2m):m\in\Z,\ m\ge3\}\cup\{1/2\}.
+\]
+\end{theorem}
+
+\begin{theorem}\label{five}
+For \(N=5\) and \(1\le j\le5-d\), the minimum of \(S_d^{(j)}\) is
+\(1/(7-d-j)\). For \(d=1\), these minima are \(1/5,1/4,1/3,1/2\).
+\end{theorem}
+
+Call a subtorus admissible if its tangent space meets the open cone
+\(0<v_1<\cdots<v_N\). The shifted value \(G(T)\) of a subtorus will
+be defined in Section~\ref{sec:limits}.
+\begin{theorem}\label{generic}
+Let \(T\) be an admissible subtorus of dimension \(e\). Suppose any
+\(e\) coordinate linear forms restricted to its tangent space are
+independent. Then \(G(T)\in S_d^{(e-d)}\) for each \(1\le d\le e\).
+\end{theorem}
+
+Theorems~\ref{main} and~\ref{generic} use neither a loneliness
+inequality for general \(N\) nor a numerical classification. For
+Theorem~\ref{five}, the only additional input is the five-runner bound
+\(\gamma(v)\ge1/(7-e)\) at rational ranks \(e=2,3\) from the companion
+proof~\cite{rank}. The rank-four and rank-five bounds follow from the
+last-layer calculation below.
+
+\section{Admissible subtori and their limits}\label{sec:limits}
+Equip $\T^n$ with the sup metric $d_\infty$. For a closed subtorus
+$T\subseteq\T^n$ define
+\[
+\rho(T)=\max_{x\in\T^n} d_\infty(x,T),\qquad
+G(T)=\min_s\max_{z\in T}\min_i\|s_i+z_i\|_{\T}.
+\]
+At $c=(1/2,\ldots,1/2)$ we have
+$\min_i\|y_i\|_\T=1/2-d_\infty(c,y)$. Thus $G(T)=1/2-\rho(T)$,
+so $G$ is increasing under inclusion and is $1$-Lipschitz for
+Hausdorff distance. Kronecker density identifies $\gamma(v)$ with
+$G(T_v)$ for the forward orbit closure $T_v$, whose dimension equals
+the rational rank of $v$. Conversely, in an admissible tangent space,
+the open cone has nonempty relative interior. A vector in the cone
+that avoids the countably many proper subspaces cut out by integer
+characters has dense orbit in that torus.
+
+\begin{lemma}\label{limits}
+A Hausdorff limit $T$ of closed connected subtori $T_i$ is a closed
+connected subtorus, and $T_i\subseteq T$ for all sufficiently large $i$.
+The limit of admissible subtori is admissible.
+\end{lemma}
+\begin{proof}
+Limits of differences establish the closed subgroup property.
+Connectedness is preserved because a separated compact limit would
+force every sufficiently close approximant to meet two disjoint open
+sets while lying inside their union. A closed connected subgroup of a
+torus is a subtorus and is the common kernel of finitely many integer
+characters. The image of $T_i$ under any such defining character is
+connected and closed in $\T$, hence is the circle or the trivial
+group. Eventually it lies in a proper neighborhood of zero, so it is
+trivial. Apply this to the finite defining set. Admissibility follows
+since the limit tangent space contains the tangent space of an
+admissible approximant.
+\end{proof}
+
+The hyperspace of nonempty compact subsets of a compact metric space is
+compact. The lemma shows that $\Sge{d}$ is compact. To analyze a
+convergent sequence of pairwise distinct values in $\Sge{d}$,
+choose any representing torus for each value and pass to a
+Hausdorff-convergent subsequence. At most one chosen torus can equal
+the limit, since the values are distinct. Proper inclusion of
+connected subtori strictly increases dimension, so
+$(\Sge{d})'\subseteq\Sge{d+1}$. The argument applies to mixed ranks as
+well as constant ranks. Iteration proves the upper inclusion.
+
+To establish $\overline{S_d}=\Sge{d}$, let $T$ be admissible of
+dimension $e\ge d$. Choose a basis $w,b_2,\ldots,b_e$ of its rational
+tangent space consisting of integer vectors, with $w$ in the open
+cone. The lines with directions
+\[
+w_M=M^{e-1}w+M^{e-2}b_2+\cdots+b_e
+\]
+converge as subtori to $T$ for large positive integers $M$; for $e=1$
+use $w_M=w$. If a Hausdorff limit were a proper subtorus of $T$, an
+integer character vanishing there but nontrivial on $T$ would
+eventually vanish on $w_M$ by Lemma~\ref{limits}. Its value is a
+nonzero polynomial in $M$, a contradiction. Span $w_M$ with
+$b_2,\ldots,b_d$ to obtain $d$-dimensional tori sandwiched between these
+lines and $T$. They converge to $T$ as well. By continuity of $G$,
+the value of $T$ belongs to $\overline{S_d}$. Derivatives agree after
+closure because $(\overline E)'=E'$ for any real set $E$: every open
+interval missing a given $x$ and meeting $\overline E$ also meets $E$.
+
+If values tend strictly to $x$ from above, their representing
+subtori have a convergent subsequence and are eventually contained
+in its limit $T$. This gives values at most $G(T)=x$, a contradiction.
+Thus every $x$ has a right-hand gap in $\Sge{1}$. The infimum of a
+nonempty subset of $\Sge{1}$ is its least element by that gap.
+The set is well-ordered.
+
+\section{Strict limits from fewer runners}
+Write $g_r(u)$ for the shifted value of distinct positive integer
+speeds $u_1<\cdots<u_r$. For each such $u$ there are arbitrarily large
+integers $M>u_r$ such that
+\[
+g_{r+1}(u,M)<g_r(u),\qquad g_{r+1}(u,M)\longrightarrow g_r(u)
+\]
+along these integers. Here are both parts of the argument.
+
+Set $F(s,t)=\min_i\|s_i+t u_i\|_\T$ on $[0,1]^r\times[0,1]$.
+It is affine on a finite rational polyhedral subdivision, by the
+finite linear branches of circular distance and the planes where
+two branches agree. On each closed cell, add the coordinate $b$
+with $0\le b\le F(s,t)$ and project to $(s,b)$. This gives finitely
+many rational polytopes. The highest point in a vertical fiber is
+$s\mapsto\max_tF(s,t)$; it is the maximum of the upper boundaries of
+those polytopes whose projections contain $s$. Refining by their
+projection faces and by comparisons of their affine upper branches
+gives a finite rational piecewise-affine function. It is continuous
+by compactness of the time interval, so its minimum is attained at
+a rational vertex $s_*$. This gives a rational worst phase.
+
+For fixed $s_*$ the function in time is piecewise affine with
+rational breakpoints and slopes in $\{\pm u_i\}$. Its maximum is
+positive, since only finitely many times in one period put any
+runner at an integer. It can be attained only at the finitely many
+rational breakpoints and period endpoints, since the slopes are
+nonzero. Choose $M$ divisible by the denominators of these
+maximizing times. Set the new runner's phase to zero. At every old
+maximizer the new runner is at an integer. At all other times an
+old runner already has distance smaller than $g_r(u)$. The
+continuous new minimum therefore has a maximum strictly below
+$g_r(u)$ at this one choice of shifts. Minimizing over all shifts
+preserves the strict upper bound.
+
+The circles of $(u,M)$ converge to the circle of $u$ times a free
+circle. For any point $(tu,\theta)$ in the product, adjust $t$ by
+at most $1/(2M)$ to put its last coordinate at $\theta$, moving the
+old coordinates by $O(M^{-1})$. The free coordinate can always
+attain distance $1/2$ regardless of its shift, so the product has
+value $g_r(u)$. Continuity gives the claimed convergence. Strictness
+ensures that a pairwise distinct subsequence exists.
+
+Fix $d$ and put $r_0=N-d+1$. Embed the circle of any $r_0$-runner
+integer velocity into $\T^N$ by taking its product with $d-1$ free
+circles. That torus is admissible, of dimension $d$, and has the
+original value. Downward induction with the strict limit above gives
+\[
+\{g_r(u):0<u_1<\cdots<u_r,\ u_i\in\Z\}
+   \subseteq S_d^{(r_0-r)}\qquad(1\le r\le r_0).
+\tag{1}\label{embed}
+\]
+To prove Theorem~\ref{five}, set $N=5$, and take $r=6-d-j$ and $u=(1,\ldots,r)$. At zero phases the circular
+points $0,t,\ldots,rt$ have a pair at distance at most $1/(r+1)$.
+Thus $g_r(u)\le1/(r+1)$. Its product torus has rank $6-r\ge2$
+for $j\ge1$, giving equality by the rank bounds (ranks two and three from the
+companion, ranks four and five from the next section). The same bound
+on \(\Sge{d+j}\) and the upper inclusion now prove the minimum formula.
+
+\subsection{The rate of approach with one fast runner}
+Let \(a=u_1\), \(b=u_r\), and \(g=g_r(u)\). Fix a rational worst phase
+\(s_*\), and let \(Q\) be a common denominator of its finitely many
+maximizing times modulo \(1\). In a small one-sided neighborhood of a
+maximizing time the old minimum distance is \(g-qx\), where \(x\) is
+the distance from the peak and \(q\) is one of the speeds. Let \(\sigma\)
+be the minimum of these one-sided slope magnitudes; then
+\(a\le\sigma\le b\).
+
+\begin{theorem}\label{rate}
+For all sufficiently large multiples \(M\) of \(Q\),
+\[
+\frac{gM}{M+b}\ \le\ g_{r+1}(u,M)\
+\le\ \frac{gM}{M+\sigma}\ \le\ \frac{gM}{M+a}.
+\]
+The lower bound holds for every integer \(M>b\). At the fixed new
+phase tuple \((s_*,0)\), the maximum is exactly \(gM/(M+\sigma)\).
+In particular, the gap \(g-g_{r+1}(u,M)\) is \(\Theta(M^{-1})\) along
+these multiples.
+\end{theorem}
+
+\begin{proof}
+Set \(R=gM/(M+b)\). For arbitrary old and new phases, choose a time
+at which the old minimum distance is maximized and hence is at least
+\(g\). The new runner's position is within circular distance \(R\)
+of the closed safe arc \([R,1-R]\). It can enter this arc by a time
+shift of magnitude at most \(R/M\). The old minimum distance is
+\(b\)-Lipschitz, so at the shifted time it remains at least
+\(g-bR/M=R\). Integer speeds allow the shifted time to be taken
+modulo the common period \(1\).
+
+For the upper bound, use \((s_*,0)\) and disjoint small neighborhoods
+of the old peaks on the time circle. On a side with slope magnitude
+\(q\), the new runner is at an integer at the peak and has distance
+at most \(Mx\) at displacement \(x\). The new joint minimum is at
+most \(\min(g-qx,Mx)\le gM/(M+q)\). For sufficiently large \(M\), the
+intersection \(x=g/(M+q)\) lies in the linear segment. There
+\(Mx\le1/2\), so the new runner's distance is exactly \(Mx\).
+The complement of the peak neighborhoods is compact and its
+old value has a fixed positive gap below \(g\). For sufficiently
+large \(M\), its value is therefore below \(gM/(M+\sigma)\).
+Maximizing over all peak sides gives the asserted fixed-phase value.
+Minimizing over phases proves the theorem.
+\end{proof}
+
+For \(u=(1,2,3,4)\), the known worst value \(g=1/5\) is attained
+at zero phases. At those phases the only maximizing times are
+\(1/5,2/5,3/5,4/5\): all five points \(0,t,2t,3t,4t\) must
+be spaced by \(1/5\). Immediately to the left of \(t=1/5\), the
+speed-one runner determines the minimum distance. Thus
+\(Q=5\) and \(\sigma=1\), and for sufficiently large multiples of \(5\)
+\[
+\frac{M}{5(M+4)}
+\ \le\ g_5(1,2,3,4,M)\
+\le\ \frac{M}{5(M+1)}.
+\]
+The deficit from the first accumulation point \(1/5\) lies between
+\(1/[5(M+1)]\) and \(4/[5(M+4)]\). For a single old runner,
+\(g=1/2\) and \(a=b=\sigma\), so the two bounds coincide.
+
+\subsection{An exact three-runner family}
+For integer \(M\ge3\), the shifted value for speeds \((1,2,M)\) is
+\[
+g_3(1,2,M)=
+\begin{cases}
+ M/[3(M+1)],    & M\equiv0\pmod3,\\
+ M/(3M+2),      & M\equiv1\pmod3,\\
+ (M+1)/[3(M+2)],& M\equiv2\pmod3.
+\end{cases}
+\]
+The finite computations in Cslovjecsek et al.~\cite[Table 2]{CMMNS}
+include examples in all three classes. The angular Kronecker
+constant is the covering radius of the orbit circle in the sup
+metric, so \(g_3=1/2-\alpha(1,2,M)\). Hare--Ramsey's general
+formula for coprime \(a,b\) and sufficiently large third speed
+already gives all three branches for sufficiently large \(M\)
+\cite[Theorem~1]{HR}. The direct interval argument in the present
+companion calculations treats every \(M\ge3\) for \((a,b)=(1,2)\). Normalize the first phase to zero and the second
+phase to \(\phi\in[0,1/2]\). At a trial threshold \(R\), the first two
+runners' common safe time lies in two closed intervals, obtained by
+intersecting \([R,1-R]\) with
+\([(j+R-\phi)/2,(j+1-R-\phi)/2]\) for \(j=0,1\).
+Multiplying the intervals by \(M\) and reducing modulo \(1\), a gap
+of length at most \(1-2R\) cannot contain an entire closed fast-runner
+safe arc disjoint from the folded intervals. This is the lower-bound
+criterion used in the residue-class calculations.
+
+\section{The final layers and order type}
+A codimension-one torus is the kernel of a primitive integer
+character $a$. For every $x$,
+\[
+d_\infty(x,\ker a)=\|a\cdot x\|_\T/\|a\|_1 .
+\tag{2}\label{distance}
+\]
+The triangle inequality proves the lower bound. For the upper
+bound take a nearest-integer error $\tau$ for $a\cdot x$ and move
+coordinate $i$ by $-\tau\,\operatorname{sgn}(a_i)/\|a\|_1$.
+Consequently $G(\ker a)=1/2-1/(2\|a\|_1)$. Admissibility excludes
+$\|a\|_1\le2$, since the primitive equation would force a zero
+coordinate, two positive coordinates summing to zero, or equal coordinates.
+Every norm \(m\ge3\) occurs using \(a=(m-1,-1,0,\ldots,0)\): choose
+the first two coordinates \(1,m-1\) and the rest strictly increasing
+above \(m-1\). The full torus has value \(1/2\).
+
+Each nonterminal value at rank \(N-1\) is also the two-runner
+shifted value for \((1,m-1)\) by \eqref{distance}. It therefore belongs
+to \(S_d^{(N-d-1)}\) for \(d<N\), by \eqref{embed}. The one-runner
+value \(1/2\) belongs to \(S_d^{(N-d)}\).
+For \(N-d\ge2\), the preceding derivative is closed and contains
+that point too. For \(N-d=1\), the preceding layer is the closed
+spectrum \(\Sge{N-1}\) consisting of the codimension-one values
+and \(1/2\). This proves the last two layers for \(d<N\).
+For \(d=N\) the spectrum itself is the singleton. The next
+derivative after a singleton is empty.
+
+The order topology on the well-ordered compact set \(\Sge{d}\)
+agrees with its real subspace topology: order intervals and rays are
+relatively open, and a continuous bijection from a compact space to
+a Hausdorff space is a homeomorphism. Write the resulting ordinal
+interval as \([0,\alpha]\). Its \(j\)-th derivative, for finite
+\(j\ge1\), consists of the nonzero ordinals \(\omega^j\beta\) in the
+interval. This follows by induction from the nonzero limit ordinals
+and the increasing continuous enumeration \(\beta\mapsto\omega^j\beta\).
+For \(d<N\) the \((N-d)\)-th derivative contains just the final point.
+The first positive multiple \(\omega^{N-d}\) must already be that point,
+so \(\alpha=\omega^{N-d}\).
+
+\section{General position and strictness}
+\begin{proof}[Proof of Theorem~\ref{generic}]
+Fix a shift $s$, and let $m$ be the maximum on $T$ of the minimum
+of the \(N\) distances. It is positive, since an admissible
+direction avoids all coordinate zeros at some time. If $m=1/2$,
+the unique possible maximum point is $c-s$. Otherwise, at any
+maximizer all active coordinates lie in affine branches of
+circular distance. If there were at most $e$ such coordinates, a
+tangent vector could increase all active distances simultaneously
+by independence of their signed coordinate forms. A sufficiently
+small step preserves the strict slack of the inactive coordinates,
+contradicting maximality. Thus every maximum has at least $e+1$
+active coordinates. Near a given maximum, inactive coordinates
+stay above $m$ and the active coordinates keep their affine branches.
+Any nearby maximum must satisfy $e$ of the original active
+equalities. Each such subsystem has the original point as its
+unique solution. The maximizing set is therefore isolated
+pointwise and compact, hence finite.
+
+Choose one shift attaining $G(T)$. For any proper subtorus
+$U\subset T$, its cosets are indexed by the positive-dimensional
+torus $T/U$. The finite maximizing set meets only finitely many
+cosets. Take a coset avoiding it and absorb its translation into
+the initial shift for $U$. At that shift the maximum on $U$ is
+strictly below $G(T)$. Minimization over shifts for $U$ can only
+lower this bound, even though its own worst shift may move with $U$.
+
+For $e>d$, choose an integer lattice basis $b_1,\ldots,b_e$ of $T$
+with $b_1$ in the open cone, by choosing a primitive integer
+vector there and extending to a basis. In basis coordinates take
+$U_M$ to be the kernel of the primitive character
+$(1,M,\ldots,M^{e-1})$. It contains the tangent direction
+$b_1-M^{-(e-1)}b_e$, so it is admissible for large $M$. For any
+$e-1$ coordinate forms the common kernel in the tangent space of
+$T$ is a line. Evaluation of the chosen character on a nonzero
+vector of that line is a nonzero polynomial in $M$. Therefore
+eventually no such line is contained in $U_M$, and the corresponding
+coordinate forms stay independent on $U_M$. These pairwise
+distinct codimension-one kernels tend to $T$: a lower-dimensional
+Hausdorff limit would eventually equal the approximants by
+Lemma~\ref{limits}. Their values are strictly below $G(T)$ and
+converge to it. Extract a distinct-value subsequence and induct on
+$e-d$, with the case $e=d$ immediate.
+\end{proof}
+
+A finite maximizing set at one minimizing shift suffices for strictness.
+Without the finite-contact condition, even distinct approximating
+subtori can have exactly the same value as their limit. For an example with \(N=5\), let
+$L_{a,b}$ be the two-coordinate orbit circle of $(a,b)$. The tori
+\[
+U_M=L_{1,2}\times\T\times L_{1,M}
+\quad\text{converge to}\quad
+T=L_{1,2}\times\T^3
+\qquad(M\ge2).
+\]
+They are admissible because their tangent spaces contain
+$(1,2,3,4,4M)$.
+For products, the shifted value is the smaller of the two factors'
+values, since the phases and maximization coordinates separate.
+By \eqref{distance},
+$G(L_{1,2})=1/3$ and $G(L_{1,M})=1/2-1/(2(M+1))\ge1/3$.
+Thus all these distinct rank-three approximants and their rank-four
+limit have value $1/3$. This does not obstruct the different strict
+sequences established above. The full reverse inclusion for the
+earlier derived layers remains open in this treatment.
+
+\section{Context and finite index}
+Henze--Malikiosis and Cslovjecsek et al.\ develop the covering-radius
+formulation of the shifted problem~\cite{HM,CMMNS}. Giri--Kravitz
+prove a dimension-jump and one-sided hierarchy for distance to a
+fixed target (Theorem 1.4 and Lemma 6.1), and discuss strict limits
+for a product with a free circle in Section 5~\cite{GK}. Kravitz
+uses a fast runner to hit the origin at old maximizing times in the
+zero-phase model~\cite[Theorem 3.1]{K}. The argument above applies
+that mechanism at a rational \emph{worst} phase. Jain--Kravitz and
+Trakulthongchai study fixed-target relative spectra; the latter's
+rational shifted extension keeps the shift fixed as the torus
+varies~\cite{JK,TT}. The covering radius here incorporates the
+worst shift over the entire phase space.
+
+For the fixed speed vector \((1,2,3,4,5)\), Ramsey's 2015 table
+already records the angular Kronecker constant \(16/47\), which
+gives the shifted value \(15/94\)~\cite{RamseyAP}. Determining
+that it is the global minimum, which speed vectors attain it, and
+the next distinct values requires the global classification.
+
+The first six distinct values for \(N=5\) are indexed below. The global
+classifications come from the companion proofs~\cite{rank,finite};
+Blanco, Criado and Santos give the bounded-height examples and
+computation~\cite[Proposition 5.11 and accompanying data]{BCS}.
+Equality classes are given up to permutations and positive common
+scaling.
+\begin{center}
+\small
+\begin{tabular}{@{}rlp{0.52\linewidth}@{}}
+\toprule
+Index & Value & Equality classes\\
+\midrule
+1 & $15/94$ & $(1,2,3,4,5)$\\
+2 & $1/6$   & Nineteen classes, listed in the companion data\\
+3 & $14/83$ & $(1,3,4,5,7)$\\
+4 & $35/202$ & $(1,3,4,7,8)$\\
+5 & $15/86$ & $(2,3,5,7,15)$\\
+6 & $3/17$ & $(1,2,3,4,14)$, $(1,4,7,8,10)$, $(3,4,7,8,10)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The companion bound on the spectrum after these six values is
+$353/2000$. The first accumulation point is $1/5$.
+
+\clearpage
+\begin{thebibliography}{99}
+\small
+\bibitem{BCS} M. Blanco, F. Criado and F. Santos,
+\emph{Coloopless zonotopes and counterexamples to the Shifted
+Lonely Runner Conjecture},
+\href{https://arxiv.org/abs/2603.24784v4}{arXiv:2603.24784v4}, 2026.
+\bibitem{CMMNS} J. Cslovjecsek, R.-D. Malikiosis, M. Nasz\'odi
+and M. Schymura, \emph{Computing the covering radius of a polytope
+with an application to lonely runners},
+\href{https://doi.org/10.1007/s00493-020-4633-8}{Combinatorica 42 (2022), 463--490},
+Sections 4.1--4.2.
+\bibitem{GK} V. Giri and N. Kravitz,
+\emph{The structure of Lonely Runner spectra},
+\href{https://doi.org/10.1017/S0305004125101497}
+{Math. Proc. Cambridge Philos. Soc. 180 (2026), 343--361}.
+\bibitem{HM} M. Henze and R.-D. Malikiosis,
+\emph{On the covering radius of lattice zonotopes and its relation to
+view-obstructions and the lonely runner conjecture},
+\href{https://arxiv.org/abs/1609.01939}{Aequationes Math. 91 (2017),
+331--352}.
+\bibitem{HR} K. E. Hare and L. T. Ramsey,
+\emph{Exact Kronecker constants of three element sets},
+\href{https://arxiv.org/abs/1503.09071}{arXiv:1503.09071}, 2015,
+Theorem~1.
+\bibitem{JK} V. Jain and N. Kravitz, \emph{Relative Lonely Runner spectra},
+\href{https://arxiv.org/abs/2411.12684}{arXiv:2411.12684};
+Combin. Theory 6 (2026), no.\ 1.
+\bibitem{K} N. Kravitz,
+\emph{Barely lonely runners and very lonely runners: a refined
+approach to the Lonely Runner Problem},
+\href{https://escholarship.org/uc/item/3wx931fh}{Combin. Theory 1 (2021)}.
+\bibitem{RamseyAP} L. T. Ramsey,
+\emph{Angular Kronecker Constants for Sets \(\{1,2,\ldots,n\}\)},
+\href{https://www.math.hawaii.edu/~ramsey/Kronecker/AngularKCforAP1toN.html}
+{online table, updated June 10, 2015}, row \(n=5\).
+\bibitem{TT} T. Trakulthongchai, \emph{Arithmetic structure of Lonely
+Runner spectra},
+\href{https://arxiv.org/html/2611.38398v1}{arXiv:2611.38398v1}, 2026,
+Theorem 1.7 and Section 1.3.
+\bibitem{rank} Companion manuscript,
+\emph{Height and full spectrum classification for five shifted runners},
+rational-rank stratification and verified orbit lemmas; companion
+data list the nineteen classes at $1/6$.
+\bibitem{finite} Companion manuscripts,
+\emph{The third spectrum value}, \emph{The fourth spectrum value},
+and \emph{The fifth and sixth spectrum values}, with exact finite checks
+and phase-window certificates.
+\end{thebibliography}
+\end{document}

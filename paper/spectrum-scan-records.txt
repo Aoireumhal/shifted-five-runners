@@ -1,0 +1,53 @@
+Fifth cutoff
+sum [15,3518] first [1,19] triples 9489068 surviving quadruples 175459569 numerical candidates 1355318 primitive candidates 840926
+one direction 817702, larger search 18047, unresolved 5177
+additional grids 5106, unresolved 71
+sum [15,3518] first [20,40] triples 9890964 surviving quadruples 176034378 numerical candidates 1428745 primitive candidates 832207
+one direction 814275, larger search 16158, unresolved 1774
+additional grids 1774, unresolved 0
+sum [15,3518] first [41,63] triples 10135910 surviving quadruples 154409218 numerical candidates 1350422 primitive candidates 813927
+one direction 802625, larger search 10977, unresolved 325
+additional grids 325, unresolved 0
+sum [15,3518] first [64,91] triples 11391484 surviving quadruples 176441875 numerical candidates 1567137 primitive candidates 959735
+one direction 948602, larger search 11097, unresolved 36
+additional grids 36, unresolved 0
+sum [15,3518] first [92,126] triples 12841554 surviving quadruples 188703147 numerical candidates 1537486 primitive candidates 922656
+one direction 913548, larger search 9097, unresolved 11
+additional grids 11, unresolved 0
+sum [15,3518] first [127,172] triples 14656490 surviving quadruples 198240638 numerical candidates 1626287 primitive candidates 981768
+one direction 972973, larger search 8794, unresolved 1
+additional grids 1, unresolved 0
+sum [15,3518] first [173,240] triples 17446390 surviving quadruples 214473222 numerical candidates 1542258 primitive candidates 927777
+one direction 919837, larger search 7940, unresolved 0
+additional grids 0, unresolved 0
+sum [15,3518] first [241,701] triples 34217664 surviving quadruples 295281101 numerical candidates 1120523 primitive candidates 659886
+one direction 652258, larger search 7628, unresolved 0
+additional grids 0, unresolved 0
+total: triples 120069524, surviving quadruples 1579043148, numerical candidates 11528176, primitive candidates 6938882, one direction 6841820, larger search 89738, flag unresolved 7324, additional grids 7253, phase cases 71
+
+Sixth cutoff
+sum [15,3829] first [1,21] triples 12423896 surviving quadruples 542034773 numerical candidates 1804591 primitive candidates 1027685
+one direction 999234, larger search 21038, unresolved 7413
+additional grids 7297, unresolved 116
+sum [15,3829] first [22,44] triples 12824476 surviving quadruples 543597890 numerical candidates 1861588 primitive candidates 1048428
+one direction 1029441, larger search 16782, unresolved 2205
+additional grids 2205, unresolved 0
+sum [15,3829] first [45,68] triples 12536336 surviving quadruples 492048863 numerical candidates 1706337 primitive candidates 967691
+one direction 955606, larger search 11818, unresolved 267
+additional grids 267, unresolved 0
+sum [15,3829] first [69,99] triples 14960609 surviving quadruples 542604300 numerical candidates 2017171 primitive candidates 1206205
+one direction 1195710, larger search 10483, unresolved 12
+additional grids 12, unresolved 0
+sum [15,3829] first [100,138] triples 16937616 surviving quadruples 624992760 numerical candidates 2018538 primitive candidates 1137468
+one direction 1130600, larger search 6862, unresolved 6
+additional grids 6, unresolved 0
+sum [15,3829] first [139,187] triples 18483335 surviving quadruples 604108891 numerical candidates 2048788 primitive candidates 1162584
+one direction 1156802, larger search 5782, unresolved 0
+additional grids 0, unresolved 0
+sum [15,3829] first [188,261] triples 22520988 surviving quadruples 672712143 numerical candidates 1969214 primitive candidates 1133076
+one direction 1127340, larger search 5736, unresolved 0
+additional grids 0, unresolved 0
+sum [15,3829] first [262,763] triples 44214996 surviving quadruples 929040851 numerical candidates 1438247 primitive candidates 789591
+one direction 784348, larger search 5243, unresolved 0
+additional grids 0, unresolved 0
+total: triples 154902252, surviving quadruples 4951140471, numerical candidates 14864474, primitive candidates 8472728, one direction 8379081, larger search 83744, flag unresolved 9903, additional grids 9787, phase cases 116
